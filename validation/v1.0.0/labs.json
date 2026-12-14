@@ -1,0 +1,654 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "0661dda97058966460025c35bcd33c84bfb7875ec11d5b1b094742cbb6a2d4a4",
+  "node": "v24.24.0",
+  "platform": "darwin",
+  "browser": "156.0.8078.4",
+  "samplesPerVariant": 5,
+  "conditions": "Local loopback, Chromium headless, 1000x800 CSS px, DPR 1, fresh context per trial, interleaved order, no network/CPU emulation. Delays and CPU workload are controlled synthetic fixture inputs.",
+  "attribution": "Hand-authored reference variants implementing documented patterns. This is not an agent-generated implementation experiment or a universal plugin effect estimate.",
+  "metrics": "primaryMs: navigation-to-primary DOM update, not LCP. acknowledgmentProxyMs: click-handler start to a double-frame callback, not field INP. imageBytes: encoded image response bodies.",
+  "summary": [
+    {
+      "scenario": "loading",
+      "metric": "primaryMs",
+      "baseline": {
+        "median": 667.5,
+        "min": 665.8000000119209,
+        "max": 694,
+        "p95": 694
+      },
+      "improved": {
+        "median": 118.5,
+        "min": 112.5,
+        "max": 128,
+        "p95": 128
+      },
+      "medianReductionPercent": 82.24719101123596
+    },
+    {
+      "scenario": "loading",
+      "metric": "pageReadyMs",
+      "baseline": {
+        "median": 667.5999999940395,
+        "min": 665.9000000059605,
+        "max": 694.2000000029802,
+        "p95": 694.2000000029802
+      },
+      "improved": {
+        "median": 672,
+        "min": 662.7000000029802,
+        "max": 678.2000000029802,
+        "p95": 678.2000000029802
+      },
+      "medianReductionPercent": -0.659077292690196
+    },
+    {
+      "scenario": "assets",
+      "metric": "imageBytes",
+      "baseline": {
+        "median": 320535,
+        "min": 320535,
+        "max": 320535,
+        "p95": 320535
+      },
+      "improved": {
+        "median": 17500,
+        "min": 17500,
+        "max": 17500,
+        "p95": 17500
+      },
+      "medianReductionPercent": 94.54037780585584
+    },
+    {
+      "scenario": "interaction",
+      "metric": "acknowledgmentProxyMs",
+      "baseline": {
+        "median": 176.90000000596046,
+        "min": 174.40000000596046,
+        "max": 218.20000000298023,
+        "p95": 218.20000000298023
+      },
+      "improved": {
+        "median": 72.59999999403954,
+        "min": 60.20000000298023,
+        "max": 79.8999999910593,
+        "p95": 79.8999999910593
+      },
+      "medianReductionPercent": 58.95986433488222
+    },
+    {
+      "scenario": "interaction",
+      "metric": "completionMs",
+      "baseline": {
+        "median": 120.20000000298023,
+        "min": 120.1000000089407,
+        "max": 121.70000000298023,
+        "p95": 121.70000000298023
+      },
+      "improved": {
+        "median": 193.69999998807907,
+        "min": 181.6000000089407,
+        "max": 201.79999999701977,
+        "p95": 201.79999999701977
+      },
+      "medianReductionPercent": -61.14808650854949
+    }
+  ],
+  "checks": [
+    {
+      "scenario": "loading",
+      "metric": "primaryMs",
+      "actual": 118.5,
+      "maximum": 450,
+      "passed": true
+    },
+    {
+      "scenario": "loading",
+      "metric": "pageReadyMs",
+      "actual": 672,
+      "maximum": 1200,
+      "passed": true
+    },
+    {
+      "scenario": "assets",
+      "metric": "imageBytes",
+      "actual": 17500,
+      "maximum": 100000,
+      "passed": true
+    },
+    {
+      "scenario": "interaction",
+      "metric": "acknowledgmentProxyMs",
+      "actual": 72.59999999403954,
+      "maximum": 100,
+      "passed": true
+    },
+    {
+      "scenario": "interaction",
+      "metric": "completionMs",
+      "actual": 193.69999998807907,
+      "maximum": 500,
+      "passed": true
+    }
+  ],
+  "history": {
+    "persisted": true,
+    "snapshotMasked": true,
+    "scope": "b",
+    "text": "Authorized fixture scope b",
+    "notRestoredReasons": [],
+    "logoutRestored": true
+  },
+  "correctness": {
+    "primaryFailureClearsBusy": true,
+    "optionalFailurePreservesPrimary": true,
+    "signedOutRestorationEmpty": true,
+    "bothLoadBranchesComplete": true,
+    "bothVariantsComplete120Jobs": true,
+    "bothVariantsRetainShell": true,
+    "scopeRevalidatedAfterRealHistoryNavigation": true
+  },
+  "runs": [
+    {
+      "scenario": "loading",
+      "variant": "baseline",
+      "iteration": 0,
+      "primaryMs": 694,
+      "pageReadyMs": 694.2000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "improved",
+      "iteration": 0,
+      "primaryMs": 117.70000000298023,
+      "pageReadyMs": 668.3000000119209,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "improved",
+      "iteration": 1,
+      "primaryMs": 112.5,
+      "pageReadyMs": 662.7000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "baseline",
+      "iteration": 1,
+      "primaryMs": 667.5,
+      "pageReadyMs": 667.5999999940395,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "baseline",
+      "iteration": 2,
+      "primaryMs": 671.5999999940395,
+      "pageReadyMs": 671.9000000059605,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "improved",
+      "iteration": 2,
+      "primaryMs": 125.70000000298023,
+      "pageReadyMs": 677.1000000089407,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "improved",
+      "iteration": 3,
+      "primaryMs": 118.5,
+      "pageReadyMs": 672,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "baseline",
+      "iteration": 3,
+      "primaryMs": 666.0999999940395,
+      "pageReadyMs": 666.2000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "baseline",
+      "iteration": 4,
+      "primaryMs": 665.8000000119209,
+      "pageReadyMs": 665.9000000059605,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "loading",
+      "variant": "improved",
+      "iteration": 4,
+      "primaryMs": 128,
+      "pageReadyMs": 678.2000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "baseline",
+      "iteration": 0,
+      "primaryMs": 671.7000000029802,
+      "pageReadyMs": 671.7000000029802,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 186.20000000298023,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 320535,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "improved",
+      "iteration": 0,
+      "primaryMs": 116.3999999910593,
+      "pageReadyMs": 667.3999999910593,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 129.79999999701977,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 17500,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "improved",
+      "iteration": 1,
+      "primaryMs": 116.29999999701977,
+      "pageReadyMs": 667.7000000029802,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 28.299999997019768,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 17500,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "baseline",
+      "iteration": 1,
+      "primaryMs": 672.0999999940395,
+      "pageReadyMs": 672.0999999940395,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 163.69999998807907,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 320535,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "baseline",
+      "iteration": 2,
+      "primaryMs": 670.3000000119209,
+      "pageReadyMs": 670.3000000119209,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 27.80000001192093,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 320535,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "improved",
+      "iteration": 2,
+      "primaryMs": 120.1000000089407,
+      "pageReadyMs": 671.3000000119209,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 37.20000000298023,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 17500,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "improved",
+      "iteration": 3,
+      "primaryMs": 117.70000000298023,
+      "pageReadyMs": 667.7000000029802,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 67.79999999701977,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 17500,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "baseline",
+      "iteration": 3,
+      "primaryMs": 666.7000000029802,
+      "pageReadyMs": 666.7000000029802,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 48.29999999701977,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 320535,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "baseline",
+      "iteration": 4,
+      "primaryMs": 685.5999999940395,
+      "pageReadyMs": 685.7999999970198,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 77.70000000298023,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 320535,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "assets",
+      "variant": "improved",
+      "iteration": 4,
+      "primaryMs": 116.5,
+      "pageReadyMs": 665.7000000029802,
+      "optional": "Optional content ready",
+      "imageDecodeMs": 36,
+      "geometry": [
+        800,
+        450
+      ],
+      "acknowledgmentProxyMs": null,
+      "completionMs": null,
+      "completedJobs": 0,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 17500,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "baseline",
+      "iteration": 0,
+      "primaryMs": 677.9000000059605,
+      "pageReadyMs": 678,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 218.20000000298023,
+      "completionMs": 121.70000000298023,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 94,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "improved",
+      "iteration": 0,
+      "primaryMs": 114,
+      "pageReadyMs": 665.2999999970198,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 60.20000000298023,
+      "completionMs": 181.6000000089407,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 0,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "improved",
+      "iteration": 1,
+      "primaryMs": 116.70000000298023,
+      "pageReadyMs": 667.5,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 72.79999999701977,
+      "completionMs": 194.1000000089407,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 62,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "baseline",
+      "iteration": 1,
+      "primaryMs": 672.1000000089407,
+      "pageReadyMs": 672.2000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 175.1000000089407,
+      "completionMs": 120.20000000298023,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 121,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "baseline",
+      "iteration": 2,
+      "primaryMs": 669.3999999910593,
+      "pageReadyMs": 669.5,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 190.30000001192093,
+      "completionMs": 120.1000000089407,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 121,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "improved",
+      "iteration": 2,
+      "primaryMs": 128.70000000298023,
+      "pageReadyMs": 678.4000000059605,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 72.59999999403954,
+      "completionMs": 193.69999998807907,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 64,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "improved",
+      "iteration": 3,
+      "primaryMs": 115.40000000596046,
+      "pageReadyMs": 669.3000000119209,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 65.6000000089407,
+      "completionMs": 186.40000000596046,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 63,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "baseline",
+      "iteration": 3,
+      "primaryMs": 669,
+      "pageReadyMs": 669.0999999940395,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 176.90000000596046,
+      "completionMs": 120.1000000089407,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 121,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "baseline",
+      "iteration": 4,
+      "primaryMs": 672.3999999910593,
+      "pageReadyMs": 672.7000000029802,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 174.40000000596046,
+      "completionMs": 120.20000000298023,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 121,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    },
+    {
+      "scenario": "interaction",
+      "variant": "improved",
+      "iteration": 4,
+      "primaryMs": 116.40000000596046,
+      "pageReadyMs": 681,
+      "optional": "Optional content ready",
+      "acknowledgmentProxyMs": 79.8999999910593,
+      "completionMs": 201.79999999701977,
+      "completedJobs": 120,
+      "maxInteractionLongTaskMs": 67,
+      "imageBytes": 0,
+      "primary": "Primary content ready",
+      "shell": true
+    }
+  ]
+}

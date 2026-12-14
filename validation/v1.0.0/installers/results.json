@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "installer": "plugins@1.3.5",
+  "source": "local checkout",
+  "node": "v24.24.0",
+  "method": "Node os.homedir shim for the Node installer, CLAUDE_CONFIG_DIR for child native Claude registration; child CODEX_HOME isolated, actual user configuration untouched.",
+  "results": [
+    {
+      "target": "codex",
+      "exit": 0,
+      "inventories": {
+        "codex": {
+          "installedHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+          "version": "1.0.0",
+          "skills": [
+            "asset-performance",
+            "backend-performance",
+            "data-performance",
+            "database-performance",
+            "doherty-threshold",
+            "memory-performance",
+            "performance-engineering",
+            "performance-testing",
+            "progressive-page-rendering",
+            "react-native-performance",
+            "react-performance",
+            "rendering-performance"
+          ],
+          "events": [
+            "SessionStart",
+            "UserPromptSubmit",
+            "PostToolUse"
+          ],
+          "adapter": "./hooks/codex.json"
+        }
+      }
+    },
+    {
+      "target": "claude-code",
+      "exit": 0,
+      "inventories": {
+        "claude-code": {
+          "installedHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+          "version": "1.0.0",
+          "skills": [
+            "asset-performance",
+            "backend-performance",
+            "data-performance",
+            "database-performance",
+            "doherty-threshold",
+            "memory-performance",
+            "performance-engineering",
+            "performance-testing",
+            "progressive-page-rendering",
+            "react-native-performance",
+            "react-performance",
+            "rendering-performance"
+          ],
+          "events": [
+            "SessionStart",
+            "UserPromptSubmit",
+            "PostToolUse"
+          ],
+          "adapter": "./hooks/claude.json"
+        }
+      }
+    },
+    {
+      "target": "auto",
+      "exit": 0,
+      "inventories": {
+        "codex": {
+          "installedHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+          "version": "1.0.0",
+          "skills": [
+            "asset-performance",
+            "backend-performance",
+            "data-performance",
+            "database-performance",
+            "doherty-threshold",
+            "memory-performance",
+            "performance-engineering",
+            "performance-testing",
+            "progressive-page-rendering",
+            "react-native-performance",
+            "react-performance",
+            "rendering-performance"
+          ],
+          "events": [
+            "SessionStart",
+            "UserPromptSubmit",
+            "PostToolUse"
+          ],
+          "adapter": "./hooks/codex.json"
+        },
+        "claude-code": {
+          "installedHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+          "version": "1.0.0",
+          "skills": [
+            "asset-performance",
+            "backend-performance",
+            "data-performance",
+            "database-performance",
+            "doherty-threshold",
+            "memory-performance",
+            "performance-engineering",
+            "performance-testing",
+            "progressive-page-rendering",
+            "react-native-performance",
+            "react-performance",
+            "rendering-performance"
+          ],
+          "events": [
+            "SessionStart",
+            "UserPromptSubmit",
+            "PostToolUse"
+          ],
+          "adapter": "./hooks/claude.json"
+        }
+      }
+    }
+  ]
+}

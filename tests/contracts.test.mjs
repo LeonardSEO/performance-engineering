@@ -28,3 +28,37 @@ test('HTTP ETag revalidation returns a bodyless 304 and avoids a second body tra
  assert.equal(next.status,304);assert.equal(await next.text(),'');
  assert.equal((await (await fetch(lab.url+'/counters')).json()).revalidationBodies,1);
 });
+
+test('invalid writes leave state intact and late replay cannot replace newer canonical state',async t=>{
+ const lab=await startLab();t.after(lab.close);
+ const headers={Authorization:'Bearer fixture-a','If-Match':'"0"','Idempotency-Key':'early','Content-Type':'application/json'};
+ const send=(body,extra={})=>fetch(lab.url+'/preference',{method:'PUT',headers:{...headers,...extra},body});
+ for(const body of ['','not json','null','{}','{"value":"false"}'])assert.equal((await send(body)).status,400);
+ assert.equal((await send(JSON.stringify({value:true,padding:'é'.repeat(2100)}))).status,413);
+ assert.equal((await send('{"value":true}')).status,200);
+ assert.equal((await send('{"value":false}',{'If-Match':'"1"','Idempotency-Key':'latest'})).status,200);
+ const previous=await send('{"value":true}');
+ assert.equal(previous.headers.get('idempotency-replayed'),'true');
+ assert.deepEqual(await previous.json(),{value:true,revision:1});
+ const current=await fetch(lab.url+'/preference',{headers:{Authorization:headers.Authorization}});
+ assert.deepEqual(await current.json(),{value:false,revision:2});
+});
+test('revalidation recognizes a weak match in a list and transfers a new representation on a miss',async t=>{
+ const lab=await startLab();t.after(lab.close);
+ const conditional=tag=>fetch(lab.url+'/revalidate',{headers:{'If-None-Match':tag}});
+ for(const tag of ['"old", W/"catalog-v1"','*']) {
+  const match=await conditional(tag);
+  assert.equal(match.status,304);assert.equal(await match.text(),'');
+ }
+ assert.equal((await conditional('"old"')).status,200);
+});
+test('issued receipts cannot be mutated through returned record references',async()=>{
+ const {VersionedStore}=await import('../labs/contracts.mjs');
+ const store=new VersionedStore();
+ const op={tenant:'a',id:'item',mutationId:'first',value:true,ifMatch:'"0"'};
+ const result=store.write(op);
+ assert.throws(()=>result.record.value=false);
+ assert.equal(store.write(op).record.value,true);
+ assert.equal(store.read('a','item').value,true);
+ assert.equal(store.write({...op,mutationId:123}).status,400);
+});

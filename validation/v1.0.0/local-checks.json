@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "scope": "local",
+  "passedRequired": true,
+  "allChecksPassed": false,
+  "checks": [
+    {
+      "name": "Node 22 checks",
+      "status": "passed"
+    },
+    {
+      "name": "Node 24 checks",
+      "status": "passed"
+    },
+    {
+      "name": "bilingual and legacy routing",
+      "status": "passed"
+    },
+    {
+      "name": "locked source bytes",
+      "status": "passed"
+    },
+    {
+      "name": "both extracted and rebuilt archives",
+      "status": "passed"
+    },
+    {
+      "name": "isolated installers and loaders",
+      "status": "passed"
+    },
+    {
+      "name": "hook process budgets and silent state",
+      "status": "passed"
+    },
+    {
+      "name": "browser completion and restoration",
+      "status": "passed"
+    },
+    {
+      "name": "proof speedup",
+      "status": "passed"
+    },
+    {
+      "name": "proof bound",
+      "status": "passed"
+    },
+    {
+      "name": "implementation scorer controls",
+      "status": "passed"
+    },
+    {
+      "name": "codex native post-edit hook",
+      "status": "waived"
+    },
+    {
+      "name": "codex native compaction",
+      "status": "passed"
+    },
+    {
+      "name": "codex review pairs",
+      "status": "passed"
+    },
+    {
+      "name": "codex implementation pairs",
+      "status": "passed"
+    },
+    {
+      "name": "claude native post-edit hook",
+      "status": "waived"
+    },
+    {
+      "name": "claude native compaction",
+      "status": "waived"
+    },
+    {
+      "name": "claude review pairs",
+      "status": "waived"
+    },
+    {
+      "name": "claude implementation pairs",
+      "status": "waived"
+    },
+    {
+      "name": "automatic 100x target on live Codex",
+      "status": "passed"
+    }
+  ]
+}

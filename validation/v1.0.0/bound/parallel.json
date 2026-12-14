@@ -1,0 +1,228 @@
+{
+  "journey": "Start to accepted result under the mandatory 120 ms contract",
+  "command": "npm run bench:bound",
+  "precisionMs": 0.001,
+  "baselineRevision": "09ac328fa4c75db5aa76d93a679ad3c5ddb9469a624f9f89386b31dcfe0100b6#serial",
+  "candidateRevision": "09ac328fa4c75db5aa76d93a679ad3c5ddb9469a624f9f89386b31dcfe0100b6#parallel",
+  "approaches": [
+    {
+      "method": "parallel",
+      "evidence": "trials.json#parallel"
+    },
+    {
+      "method": "overlap",
+      "evidence": "trials.json#overlap"
+    }
+  ],
+  "floor": {
+    "ms": 120,
+    "constraint": "No valid output may be accepted earlier than 120 ms after start.",
+    "evidence": "scripts/benchmark-bound.mjs checks elapsed >= floorMs on the complete operation."
+  },
+  "pairs": [
+    {
+      "id": "0",
+      "order": "AB",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 209.774125,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-0"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 177.51425,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-0"
+      }
+    },
+    {
+      "id": "1",
+      "order": "BA",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 207.887667,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-1"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 177.128875,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-1"
+      }
+    },
+    {
+      "id": "2",
+      "order": "AB",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 208.514375,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-2"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 180.044959,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-2"
+      }
+    },
+    {
+      "id": "3",
+      "order": "BA",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 211.656125,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-3"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 184.228292,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-3"
+      }
+    },
+    {
+      "id": "4",
+      "order": "AB",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 213.324833,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-4"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 177.494209,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-4"
+      }
+    },
+    {
+      "id": "5",
+      "order": "BA",
+      "baseline": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 235.452834,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#serial-5"
+      },
+      "candidate": {
+        "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+        "workload": "exactly 2 reads and validated completion",
+        "ms": 201.78775,
+        "attempted": 2,
+        "completed": 2,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#parallel-5"
+      }
+    }
+  ]
+}

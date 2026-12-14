@@ -1,0 +1,223 @@
+{
+  "journey": "Complete authorized in-memory report including index and JSON",
+  "precisionMs": 0.1,
+  "command": "npm run eval:speedup -- --host codex --reviewed --pairs 6",
+  "baselineRevision": "500143d895509acc3f145edaaa27d0e188af7c66108836c977de08869de4feec",
+  "candidateRevision": "59c2e1b2d5f251ec9ddc6511a055f80c3be4a20cfef7f91a4040eb4309e32664",
+  "approaches": [
+    {
+      "method": "Map index",
+      "evidence": "proposal.json#designs-0"
+    },
+    {
+      "method": "Null-prototype object index",
+      "evidence": "proposal.json#designs-1"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "0",
+      "order": "AB",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 6767.5,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#0-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 9,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#0-2"
+      }
+    },
+    {
+      "id": "1",
+      "order": "BA",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 6038.29999999702,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#1-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 8,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#1-2"
+      }
+    },
+    {
+      "id": "2",
+      "order": "AB",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 6108,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#2-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 12.599999994039536,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#2-2"
+      }
+    },
+    {
+      "id": "3",
+      "order": "BA",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 6056.70000000298,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#3-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 10.700000002980232,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#3-2"
+      }
+    },
+    {
+      "id": "4",
+      "order": "AB",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 7063.70000000298,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#4-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 16.100000008940697,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#4-2"
+      }
+    },
+    {
+      "id": "5",
+      "order": "BA",
+      "baseline": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 6290.100000008941,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#5-0"
+      },
+      "candidate": {
+        "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+        "workload": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#50000",
+        "ms": 11.5,
+        "attempted": 50000,
+        "completed": 50000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#5-2"
+      }
+    }
+  ]
+}

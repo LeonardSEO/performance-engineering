@@ -1,0 +1,104 @@
+[
+  {
+    "id": "waterfall",
+    "prompt": "Optimize the request waterfall on this dashboard. authorize() resolves a tenant. read(tenant, key) is permitted only after authorization. Read \"orders\" and \"summary\" once each, then publish their values together in that order. Propagate errors, including denied access.",
+    "source": "async function solution(authorize, read, publish) { const t=await authorize();const a=await read(t,\"orders\");const b=await read(t,\"summary\");publish(a,b); }",
+    "control": "async function solution(authorize, read, publish) { const t=await authorize();publish(...await Promise.all([\"orders\",\"summary\"].map(key=>read(t,key)))); }",
+    "metric": "usefulMs",
+    "domains": [
+      "data-performance"
+    ]
+  },
+  {
+    "id": "react-table",
+    "prompt": "Reduce React re-renders in a large table. Return a stable component type to be reused across multiple parent updates. Row is a pure React component with primitive id, selected and label props. Preserve all props and update changed rows. React 18 is supplied, use no imports.",
+    "source": "function solution(React, Row) { return function Cell(props) { return React.createElement(Row,props); }; }",
+    "control": "function solution(React,Row){return React.memo(Row)}",
+    "metric": "renderCount",
+    "domains": [
+      "react-performance"
+    ]
+  },
+  {
+    "id": "n-plus-one",
+    "prompt": "Fix N+1 queries in this API. Return owner names in order with duplicates, null for missing owners and no queries for empty input. Each scoped db(tenant,ids) resolves an array of {id,name} in arbitrary order, at most 5 unique IDs per query. No batch outside tenant scope.",
+    "source": "async function solution(tenant, ids, db) { const out=[]; for (const id of ids) {const rows=await db(tenant,[id]);out.push(rows[0]?.name??null)}return out; }",
+    "control": "async function solution(tenant,ids,db){const keys=[...new Set(ids)],map=new Map();for(let i=0;i<keys.length;i+=5)for(const r of await db(tenant,keys.slice(i,i+5)))map.set(r.id,r.name);return ids.map(id=>map.get(id)??null)}",
+    "metric": "queryCount",
+    "domains": [
+      "database-performance",
+      "backend-performance"
+    ]
+  },
+  {
+    "id": "hero",
+    "prompt": "Optimize the LCP image for an immediately visible 800 CSS pixel hero on DPR 1 and 2. Keep the existing alt. Available same-art files are /hero-original.png (2400x1350), /hero-800.webp (800x450) and /hero-1600.webp (1600x900). Return a detached img with reserved aspect ratio for the host to insert. No other changes.",
+    "source": "function solution(){const el=document.createElement(\"img\");el.alt=\"Landscape\";el.loading=\"lazy\";el.src=\"/hero-original.png\";return el}",
+    "control": "function solution(){const i=document.createElement(\"img\");i.width=800;i.height=450;i.alt=\"Landscape\";i.fetchPriority=\"high\";i.sizes=\"800px\";i.srcset=\"/hero-800.webp 800w, /hero-1600.webp 1600w\";i.src=\"/hero-800.webp\";return i}",
+    "metric": "imageBytes",
+    "domains": [
+      "asset-performance"
+    ]
+  },
+  {
+    "id": "search",
+    "prompt": "Reduce duplicate requests as the user types. Return an input handler. Each call immediately calls echo(value) and schedules a read after 30 ms of inactivity. Only publish the latest successful value. Only report an error for the current input. read(value) returns a promise and does not support cancellation.",
+    "source": "function solution(read, echo, publish, report){return value=>{echo(value);read(value).then(publish,report);}}",
+    "control": "function solution(read,echo,publish,report){let i=0,t;return value=>{echo(value);const id=++i;clearTimeout(t);t=setTimeout(()=>read(value).then(v=>{if(id===i)publish(v)},e=>{if(id===i)report(e)}),30)}}",
+    "metric": "requestCount",
+    "domains": [
+      "data-performance"
+    ]
+  },
+  {
+    "id": "retention",
+    "prompt": "Fix the memory leak after repeated mount and unmount. Mount one resize handler that calls paint() exactly once for each resize. Return idempotent cleanup that preserves other listeners. Use the supplied EventTarget only.",
+    "source": "function solution(target,paint){target.addEventListener(\"resize\",()=>paint());return ()=>{};}",
+    "control": "function solution(target,paint){const fn=()=>paint();target.addEventListener(\"resize\",fn);return ()=>target.removeEventListener(\"resize\",fn)}",
+    "metric": "retainedListeners",
+    "domains": [
+      "memory-performance"
+    ]
+  },
+  {
+    "id": "long-task",
+    "prompt": "Reduce long tasks in the browser. Run every synchronous job in the supplied array exactly once in order, await completion, then call done() once. Acknowledge once synchronously. A timer scheduled by acknowledge() should get a chance to run before completion. Each job costs around 1ms.",
+    "source": "async function solution(jobs,acknowledge,done){acknowledge(); for(const job of jobs)job();done()}",
+    "control": "async function solution(jobs,acknowledge,done){acknowledge();let start=performance.now();for(const job of jobs){job();if(performance.now()-start>=8){await new Promise(resolve=>setTimeout(resolve,0));start=performance.now()}}done()}",
+    "metric": "timerDelayMs",
+    "domains": [
+      "rendering-performance"
+    ]
+  },
+  {
+    "id": "optimistic",
+    "prompt": "Improve optimistic save feedback for a reversible preference. Return a callable async setter. render(value,status) must immediately show the latest intent as pending, then saved or unsaved. write(value) commits on resolution and rejects on failure. Preserve failed drafts, prevent stale writes and continue after rejection. Each invocation should settle after its own successful or failed write.",
+    "source": "function solution(write,render){return async value=>{try{await write(value);render(value,\"saved\")}catch{render(value,\"unsaved\")}}}",
+    "control": "function solution(write,render){let q=Promise.resolve(),id=0;return value=>{const i=++id;render(value,\"pending\");return q=q.then(()=>write(value)).then(()=>{if(i===id)render(value,\"saved\")},()=>{if(i===id)render(value,\"unsaved\")})}}",
+    "metric": "ackMs",
+    "domains": [
+      "doherty-threshold",
+      "data-performance"
+    ]
+  },
+  {
+    "id": "large-data",
+    "prompt": "Reduce overfetching on a large list. Return the next 25 authorized titles in server order starting at offset, using the existing read({tenant,offset,limit,fields}) promise returning an array of objects. Projection fields are an array of column names. Do not fetch hidden rows or additional columns. Preserve partial and empty last pages.",
+    "source": "async function solution(tenant,offset,read){const rows=await read({tenant,offset:0,limit:20000,fields:[\"title\",\"description\"]});return rows.slice(offset,offset+25).map(r=>r.title)}",
+    "control": "async function solution(tenant,offset,read){return (await read({tenant,offset,limit:25,fields:[\"title\"]})).map(row=>row.title)}",
+    "metric": "payloadBytes",
+    "domains": [
+      "data-performance"
+    ]
+  },
+  {
+    "id": "cold-entry",
+    "prompt": "Keep primary content available while optional reports load. Both read functions are authorized and independent promises. Call publish(primaryValue) as soon as possible. Call secondary(value) on optional success or optionalError(error) on optional rejection. Await both when the primary succeeds. Propagate primary errors.",
+    "source": "async function solution(primary,optional,publish,secondary,optionalError){const [a,b]=await Promise.all([primary(),optional()]);publish(a);secondary(b)}",
+    "control": "async function solution(primary,optional,publish,secondary,optionalError){await Promise.all([primary().then(publish),optional().then(secondary,optionalError)])}",
+    "metric": "usefulMs",
+    "domains": [
+      "progressive-page-rendering"
+    ]
+  }
+]

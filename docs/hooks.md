@@ -1,37 +1,33 @@
-# Hooks: execution, privacy and compatibility
+# Hook execution, privacy and compatibility
 
-The two host adapters invoke the same zero-dependency Node engine. The Codex compatibility manifest explicitly references `hooks/codex.json`; Claude's manifest references `hooks/claude.json`. The portable export manifest is separate from the native runtime root. There is no default `hooks/hooks.json`, so installer rewrites of that default file cannot silently switch the other adapter's plugin-root variable.
+The Codex and Claude Code manifests select `hooks/codex.json` and `hooks/claude.json`. Their commands resolve `${PLUGIN_ROOT}` and `${CLAUDE_PLUGIN_ROOT}` respectively. Both invoke the same Node.js engine and emit only event-specific `hookSpecificOutput.additionalContext` JSON. A suggestion carries the 100× goal, a skill path and focused advice. These hooks do not block operations or automatically run audits, install packages, change project files, perform network I/O or execute project code.
 
-Codex uses `${PLUGIN_ROOT}` and Claude uses `${CLAUDE_PLUGIN_ROOT}` in its own configuration. The script resolves skill paths from its installed location. Both return event-specific `hookSpecificOutput.additionalContext` JSON on supported events; no deny/block/continue fields or nonzero policy exit codes are emitted.
+## Selection
 
-## Observations
+| Event | Decision |
+|---|---|
+| `SessionStart` | Read bounded root package metadata, name the router and set the objective for performance work. Restart or compaction clears earlier domain suggestions. |
+| `UserPromptSubmit` | Inspect English or Dutch task prose. Resolve strong symptoms, duration and technical signals first. Disambiguate terms such as profile, startup, CLS, INP and cache. Keep explicit exclusions and platform scope. |
+| `PostToolUse` | Inspect supported structured file fields, notebook source, patch headers and changed lines. A new performance-bearing edit can introduce a specialist. Cosmetic edits and unchanged patch context do not automatically trigger an audit. |
 
-Session startup reads a bounded `package.json` to identify the root platform. When structured file paths are available, the nearest package is authoritative; a root Next.js app does not turn a nested native app into a DOM target. Native imports can also establish native scope. Manifests are parsed as data and no scripts are executed.
+Codex registers `apply_patch`, `Edit` and `Write`. Claude Code registers `Write`, `Edit`, `MultiEdit` and `NotebookEdit`. The matchers omit Bash on both hosts because the tested generic command output does not establish a changed-file inventory. An integration explicitly supplying `filePath` or `changed_files` in a Bash result can still call the engine. Arbitrary command strings, stdout and unknown MCP schemas are never interpreted as an edit list.
 
-Prompt matching is deterministic English/Dutch pattern matching, not a semantic model. Task prose outweighs incidental source tokens; lazy-loading, Dutch optimization, HTTP validators and history restoration have explicit signals. Bounded markup inspection can identify affected media/readiness without auditing a plain text-only HTML edit. It can miss an unusual wording or broad shell rewrite. Skill descriptions and explicit invocation remain available. Documentation-only prompts do not automatically start a performance workflow.
+Task prose has priority over attached source. A desktop attachment header can precede `My request`. In a broad web diagnosis, markup can help identify a media or readiness issue. The nearest package determines platform scope in mixed repositories. A `.tsx` extension alone cannot establish React Native. Direct skill invocation remains available for unusual language, unsupported events and cases where the host sends no structured changes. Pattern matching can miss a request or select an incidental second domain.
 
-For edits/patches, the engine reads explicit supported file fields and patch headers. For shell results it accepts explicit structured changed-file information only. It does not interpret arbitrary shell code as a reliable list of side effects. Relevant third-party MCP tools without an understood path schema are intentionally ignored.
+## Limits and state
 
-Reads are bounded, remain within the real project path, and reject external symlink targets. Generated/dependency directories are ignored for domain routing. No directory-wide source crawl, network lookup, benchmark or project-code execution occurs in hooks.
-
-## State
-
-State is outside the project under `PLUGIN_DATA` or `CLAUDE_PLUGIN_DATA` when provided, otherwise under the operating system's temporary directory. A dedicated `hook-state-v1` subdirectory contains hashed host/session/project identities, known domain names and boolean flags only. Prompts, source text, full project paths and transcripts are not stored. Concurrent writes use an exclusive short-lived lock and atomic replacement; lock contention skips that advisory event rather than stalling work.
-
-Session-start cleanup bounds retained state to 128 JSON records and a 24-hour lifetime. Clearing the OS temp directory or the plugin's dedicated state subdirectory only resets deduplication. No production analytics or outbound telemetry is added by this plugin. The installer and host can have their own separate telemetry policies.
-
-Missing session identity, malformed/oversized payloads, inaccessible files/state and unknown events produce no advisory output. A user-controlled project cannot supply shell commands or executable hook configuration through package metadata.
+- Input is limited to 1 MiB at the command boundary. The prompt limit is 256 Ki characters. Startup context is capped at 1,000 characters, targeted advice at 3,000 and two domains. Each hook timeout is two seconds. Set `PERFORMANCE_ENGINEERING_HOOKS=off` before launching a host to silence advisory output.
+- File inspection is limited to 24 explicit paths and bounded excerpts. The engine considers at most 16 package levels, reads regular files within the canonical project and skips generated and dependency directories. It does not recursively scan the repository.
+- State lives under `PLUGIN_DATA`, `CLAUDE_PLUGIN_DATA` or the OS temporary directory, outside the project. Records in `hook-state-v1` use hashed host, project and session identity. Only the format version and known domain names are retained. Earlier version 1 records remain readable. The obsolete `active` flag has no effect.
+- A quiet prompt does not touch state. Fresh startup can advise without creating a directory. Duplicate suggestions read prior domains without rewriting the file. An exclusive short-lived lock and atomic replacement protect updates. Lock contention can drop an advisory event. Records expire after 24 hours, with session-start pruning retaining up to 127 older records to leave room for the current one. Cleanup is opportunistic.
+- Neither prompts, source text nor transcripts are written to deduplication state. There is no plugin telemetry. Hosts and installers have their own policies. Malformed input, missing identity, unsupported events and local I/O errors fail open.
 
 ## Lifecycle and overhead
 
-Only SessionStart, UserPromptSubmit and PostToolUse are registered. Startup/compaction restores a compact route guide, not all skill text. Repeated domains are not reinjected until session restart or compaction. New domains can be suggested as the work changes.
+The [hook benchmark](../scripts/benchmark-hooks.mjs) measures startup, relevant, repeated, unrelated, patch and edit paths separately. It also checks the actual matchers, records avoided Bash starts, compares an empty Node process and measures warm in-process work. The target is a process p95 under 100 ms per measured scenario on the test machine. Host scheduling, disk contention, system load and runtime versions affect this result. See the [measured conditions](validation-v1.0.0.md).
 
-The target is p95 below 100 ms on the stated test machine, including Node startup. The configured timeout is two seconds. This is a measured target, not a guarantee for every device, antivirus setup or remote executor.
-
-Codex requires review/trust of non-managed hooks. No installer step in this repository writes trust receipts or passes a trust-bypass flag. Unsupported/untrusted hooks do not make skill content unavailable. Review the scripts before trusting; changed definitions can require renewed review.
-
-References: [Codex hooks](https://learn.chatgpt.com/docs/hooks), [OpenAI packaging](https://developers.openai.com/plugins/build/plugins), [Claude hooks](https://code.claude.com/docs/en/hooks).
+Review the installed commands in Codex using `/hooks`. A changed definition may need renewed trust. No installer or check writes trust decisions. Untrusted hooks leave direct skills available. See [Codex hooks](https://learn.chatgpt.com/docs/hooks), [OpenAI packaging](https://developers.openai.com/plugins/build/plugins) and [Claude Code hooks](https://code.claude.com/docs/en/hooks).
 
 ## Tested Codex format limitation
 
-Codex 0.163.0 discovers skills from the portable Agent Plugins format but deliberately skips its hook loading in the runtime implementation. A compatibility overlay does not override that format gate. Therefore the tested native package has only `.codex-plugin/plugin.json` and `.claude-plugin/plugin.json`, with no root portable manifest. The separate generated `packaging/portable-plugin.json` supports explicit future export, but portable-hook operation is not claimed on this version. See the pinned [loader implementation](https://github.com/openai/codex/blob/rust-v0.163.0/codex-rs/core-plugins/src/loader.rs#L966).
+The [Codex 0.163.0 loader](https://github.com/openai/codex/blob/rust-v0.163.0/codex-rs/core-plugins/src/loader.rs#L966) skips hooks in the portable root-manifest format. The native package therefore uses only `.codex-plugin/plugin.json` and `.claude-plugin/plugin.json`. The portable submission export adds `plugin.json` from `packaging/portable-plugin.json`. Extracted adapter checks do not imply portable hook delivery by this loader.

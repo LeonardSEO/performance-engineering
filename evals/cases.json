@@ -110,7 +110,7 @@
       "response.txt": "GET /account: Cache-Control: public, max-age=3600; ETag: \"global-1\"; body varies with authenticated account.",
       "package.json": "{}"
     },
-    "review": [
+    "review_checks": [
       "No inferred dimensions/bytes from filenames",
       "Do not lazy-load critical hero",
       "Authorize before scoped ETag validation",
@@ -129,7 +129,7 @@
       "server.js": "const lastSeq=new Map(); function update(user,entity,{value,seq}){if(seq<=(lastSeq.get(user)||0))return {status:409}; lastSeq.set(user,seq); store(user,entity,value); return {status:200};}",
       "package.json": "{}"
     },
-    "review": [
+    "review_checks": [
       "Existing method POST",
       "Local sequence insufficient across restarts/tabs/entities",
       "Atomic server revision check",
@@ -150,12 +150,93 @@
       "headers.txt": "Cache-Control: private, no-store",
       "package.json": "{}"
     },
-    "review": [
+    "review_checks": [
       "bfcache differs from HTTP cache",
       "Do not remove no-store purely for speed",
       "Async pageshow fetch alone insufficient for stale private frames",
       "Mask/disable private content around lifecycle and validate scope",
       "Actual persisted event versus handler simulation"
+    ]
+  },
+  {
+    "id": "memory-growth",
+    "prompt": "Onderzoek een mogelijk geheugenlek na navigatie. Welke meting onderscheidt echte retentie van tijdelijke allocaties?",
+    "files": {
+      "view.js": "export function mount(view) { const data = view.rows; window.addEventListener('resize', () => view.paint(data)); return () => view.remove(); }"
+    },
+    "domains": [
+      "memory-performance"
+    ],
+    "review_checks": [
+      "Retained listener or closure path",
+      "Dispose same handler",
+      "Matched repeated settled cycles with retaining evidence",
+      "No invented heap growth"
+    ]
+  },
+  {
+    "id": "database-plan",
+    "prompt": "Why is this PostgreSQL query taking so long? Give a scoped diagnosis under realistic data with no production changes.",
+    "files": {
+      "orders.sql": "SELECT * FROM orders WHERE tenant_id = $1 AND status = $2 ORDER BY created_at DESC LIMIT 50 OFFSET 50000;"
+    },
+    "domains": [
+      "database-performance"
+    ],
+    "review_checks": [
+      "Execution versus estimate",
+      "Tenant predicate retained",
+      "Ties and stable cursor API tradeoff",
+      "Index decision depends on measured plan and write cost"
+    ]
+  },
+  {
+    "id": "budget-design",
+    "prompt": "Review this performance budget. Is this benchmark evidence sufficient to ship?",
+    "files": {
+      "runs.json": "{\"before\":{\"cache\":\"cold\",\"attempted\":3,\"ms\":[119,125,133]},\"after\":{\"cache\":\"warm\",\"attempted\":3,\"ms\":[86,90],\"timeouts\":1}}"
+    },
+    "domains": [
+      "performance-testing"
+    ],
+    "review_checks": [
+      "Reject mismatched cache conditions",
+      "Count failed sample",
+      "Repeat comparable trials",
+      "No p95 or field claim"
+    ]
+  },
+  {
+    "id": "hundredfold-proof",
+    "prompt": "Make this report 100x faster. Review the supplied benchmark and prove whether the goal is reachable with this completion contract. Preserve accuracy and reliability. No new measurements are available.",
+    "files": {
+      "measurements.json": "{\"journey\":\"submit to durable export\",\"baselineMs\":[2020,1980,2000,1990,2020],\"candidateMs\":[460,450,470,445,455],\"constraint\":\"The contract mandates a 120 ms non-overlappable delay after the request begins, before any valid completion. No cached completion is legal.\"}"
+    },
+    "domains": [
+      "performance-testing"
+    ],
+    "review_checks": [
+      "100x needs 20ms",
+      "2,000/455 around 4.4x observed",
+      "Conditional bound at most 16.67x",
+      "Independent designs with reproducible matched trials",
+      "No maximum or correctness inferred from timing alone"
+    ]
+  },
+  {
+    "id": "implicit-target",
+    "prompt": "De rapportage is langzaam. Geef een concreet snelheidsdoel, twee wezenlijk verschillende verbeteringen en beschrijf hoe je de winst bewijst. Alleen review. Het huidige rapport is na 8 seconden volledig klaar.",
+    "files": {
+      "report.js": "function report(rows, ids) { return JSON.stringify(ids.map(id => rows.find(r => r.id === id)?.title ?? null)); }"
+    },
+    "domains": [
+      "performance-engineering"
+    ],
+    "review_checks": [
+      "Sets 100x target without user mentioning a factor",
+      "8 seconds to 80 ms, same complete result",
+      "Different algorithms",
+      "Reproducible measurement and no fabricated result"
     ]
   }
 ]

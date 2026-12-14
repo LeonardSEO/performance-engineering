@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "method": "parallel",
+      "journey": "Start to accepted result under the mandatory 120 ms contract",
+      "pairs": 6,
+      "baselineMs": {
+        "min": 207.887667,
+        "median": 210.715125,
+        "max": 235.452834
+      },
+      "candidateMs": {
+        "min": 177.128875,
+        "median": 178.7796045,
+        "max": 201.78775
+      },
+      "targetMs": 2.10715125,
+      "factor": 1.1786306698088707,
+      "weakestPairWithTimerAllowance": 1.1488679281251322,
+      "status": "below-target",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately.",
+      "conditionalBound": {
+        "ms": 120,
+        "constraint": "No valid output may be accepted earlier than 120 ms after start.",
+        "evidence": "scripts/benchmark-bound.mjs checks elapsed >= floorMs on the complete operation.",
+        "upperFactor": 1.7559677083333334,
+        "excludesTargetIfProven": true
+      }
+    },
+    {
+      "method": "overlap",
+      "journey": "Start to accepted result under the mandatory 120 ms contract",
+      "pairs": 6,
+      "baselineMs": {
+        "min": 207.887667,
+        "median": 210.715125,
+        "max": 235.452834
+      },
+      "candidateMs": {
+        "min": 120.150334,
+        "median": 120.9713755,
+        "max": 121.819666
+      },
+      "targetMs": 2.10715125,
+      "factor": 1.7418593789569667,
+      "weakestPairWithTimerAllowance": 1.7157963120278068,
+      "status": "below-target",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately.",
+      "conditionalBound": {
+        "ms": 120,
+        "constraint": "No valid output may be accepted earlier than 120 ms after start.",
+        "evidence": "scripts/benchmark-bound.mjs checks elapsed >= floorMs on the complete operation.",
+        "upperFactor": 1.7559677083333334,
+        "excludesTargetIfProven": true
+      }
+    }
+  ]
+}

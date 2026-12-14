@@ -2,6 +2,8 @@
 
 Use this shared contract across the plugin. Scale verification to the change and distinguish investigation from production modification.
 
+Use the [report template](report.md) to record the comparison. For a budget or load experiment choose [test design](../../performance-testing/SKILL.md).
+
 ## Baseline
 
 Record the exact route/interaction or endpoint, dataset and scope, browser/runtime/tool versions, device/build, network/CPU constraints, cold/warm cache, authentication/consent/experiment state, and the product's existing budget. Choose a primary outcome: useful content, input feedback, p95 API latency, startup, frame time, or retained memory. Include errors/throughput where relevant.
@@ -14,7 +16,7 @@ Record the exact route/interaction or endpoint, dataset and scope, browser/runti
 | Request/DB/native profile | Time distribution in the tested workload | Workload/build/device-specific |
 | Source inspection | A hypothesis and a proposed verification | No measured regression or improvement |
 
-For a headline lab comparison, run at least three equivalent trials and report median plus range; increase samples when variance can change the decision. Do not compare a cold baseline with a warm after-run. Keep field segments, sampling and observation windows comparable. Missing data does not mean passing.
+Use at least five counterbalanced pairs for the [100× goal](hundredfold.md). For exploratory lab comparisons, run at least three equivalent trials and report median plus range; increase samples when variance can change the decision. Do not compare a cold baseline with a warm after-run. Keep field segments, sampling and observation windows comparable. Missing data does not mean passing.
 
 ## Web
 
@@ -37,10 +39,6 @@ For native work, record platform, physical device/simulator, refresh rate, relea
 Attribute the change to the diagnosed bottleneck and compare against run-to-run variance. Keep a justified improvement with correctness intact; remove speculative complexity with no demonstrable benefit. A correctness fix can be retained on its own merits without being called a speed gain. Never automatically revert unrelated user changes.
 
 Record unsuccessful attempts briefly where useful, without creating an unsolicited permanent ledger in every project. Use an existing performance log, PR description or report. Recommend a targeted synthetic budget or field monitor; do not add production telemetry or CI vendor integration without scope/authorization.
-
-| Signal and scope | Conditions | Baseline | Result | Evidence/limitation |
-|---|---|---|---|---|
-| Primary user journey | Stated profile | Measured value | Measured value or pending | Tool/run reference |
 
 Deliver measured findings, supported causes, static hypotheses, changes, correctness checks and unresolved limits separately. Field confirmation remains pending after a fresh deployment until sufficient new samples exist.
 

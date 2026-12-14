@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "compactions": [
+    {
+      "host": "codex",
+      "nativeCompactionCompleted": true,
+      "initialHookEvents": [
+        "sessionStart",
+        "userPromptSubmit"
+      ],
+      "hookRuns": [
+        {
+          "event": "sessionStart",
+          "status": "completed",
+          "hasGoal": true,
+          "hasAssetGuidance": false,
+          "hasRenderingGuidance": false,
+          "hasRouterGuidance": true
+        },
+        {
+          "event": "userPromptSubmit",
+          "status": "completed",
+          "hasGoal": true,
+          "hasAssetGuidance": true,
+          "hasRenderingGuidance": false,
+          "hasRouterGuidance": false
+        },
+        {
+          "event": "sessionStart",
+          "status": "completed",
+          "hasGoal": true,
+          "hasAssetGuidance": false,
+          "hasRenderingGuidance": false,
+          "hasRouterGuidance": true
+        },
+        {
+          "event": "userPromptSubmit",
+          "status": "completed",
+          "hasGoal": true,
+          "hasAssetGuidance": true,
+          "hasRenderingGuidance": false,
+          "hasRouterGuidance": false
+        }
+      ],
+      "initialGuidance": true,
+      "beforeResponseHasAssetSkill": true,
+      "sessionStartOnCompact": true,
+      "postCompactionAssetGuidance": true,
+      "afterResponseHasAssetSkill": true,
+      "version": "codex-cli 0.159.3",
+      "pluginVersion": "1.0.0",
+      "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1"
+    }
+  ],
+  "writes": [],
+  "waived": [
+    "codex native post-edit hook",
+    "claude native post-edit hook",
+    "claude native compaction",
+    "claude review pairs",
+    "claude implementation pairs"
+  ]
+}

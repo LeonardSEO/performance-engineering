@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Performance"
+  short_description: "Trace retained memory and verify cleanup"
+  default_prompt: "Use $memory-performance to pursue 100× speed, preserve correctness and prove the result or limits."

@@ -1,0 +1,4262 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "hosts": [
+    "codex"
+  ],
+  "excludedHosts": [
+    "claude"
+  ],
+  "harnessHash": "7d823ca0d8d704253fec199faf56006bdccac1bf18e1597824e1189af0277847",
+  "scorerHash": "3a72ac6e169c953efa64d1f35385d35bc74becd75215fa5bd4d01bf5f573b91e",
+  "browser": "156.0.8078.4",
+  "node": "v24.24.0",
+  "checkHash": "a88fde09ba97f24a296cc066112923e19067ebf0dadcc087404bffd62800edae",
+  "fixturesHash": "2276fdea120f5915f60f75c6ae419b0980d8b839748e2329955c3ca0b51095bd",
+  "delivery": "replay",
+  "trials": 5,
+  "react": "18.3.1",
+  "samples": [
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 41.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 41.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 41.400000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 41.099999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 42
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 41.8999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 42.29999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 41.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 42.30000001192093
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 42
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 42.099999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 42.1000000089407
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 41.900000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 41.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 43
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 41.6000000089407
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 43
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 43.20000000298023
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 41.80000001192093
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 43.1000000089407
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 6.0999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 5.100000008940697,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 4.5999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4.300000011920929,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 3.5,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 4.299999997019768,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 4.0999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4.200000002980232,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4.200000002980232,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 4.299999997019768,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 3.7000000029802322,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4.200000002980232,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 3.2000000029802322,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 3.8999999910593033,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 3.0999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 3.5999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 5.800000011920929,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "renderMs": 3.2000000029802322,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "renderMs": 4.399999991059303,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.900000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.299999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.199999988079071
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.700000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 8.899999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.399999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.299999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.700000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.899999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.399999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.900000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.400000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.400000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.200000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.099999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 55,
+        "source": "/hero-800.webp",
+        "lcpMs": 168,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 28,
+        "source": "/hero-800.webp",
+        "lcpMs": 92,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 29.900000005960464,
+        "source": "/hero-800.webp",
+        "lcpMs": 112,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 38.70000000298023,
+        "source": "/hero-800.webp",
+        "lcpMs": 128,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 32.8999999910593,
+        "source": "/hero-800.webp",
+        "lcpMs": 148,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 50.5,
+        "source": "/hero-800.webp",
+        "lcpMs": 108,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 27.400000005960464,
+        "source": "/hero-800.webp",
+        "lcpMs": 116,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 40.400000005960464,
+        "source": "/hero-800.webp",
+        "firstContentfulPaintMs": 104,
+        "lcpMs": 104,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 26.099999994039536,
+        "source": "/hero-800.webp",
+        "lcpMs": 100,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 33.70000000298023,
+        "source": "/hero-800.webp",
+        "lcpMs": 80,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 34.30000001192093,
+        "source": "/hero-1600.webp",
+        "lcpMs": 84,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 33.29999999701977,
+        "source": "/hero-1600.webp",
+        "lcpMs": 76,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 31,
+        "source": "/hero-1600.webp",
+        "lcpMs": 84,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 34.099999994039536,
+        "source": "/hero-1600.webp",
+        "lcpMs": 76,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 42.8999999910593,
+        "source": "/hero-1600.webp",
+        "lcpMs": 80,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 39.5,
+        "source": "/hero-1600.webp",
+        "lcpMs": 80,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 40.20000000298023,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 80,
+        "lcpMs": 80,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 34.70000000298023,
+        "source": "/hero-1600.webp",
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 34.6000000089407,
+        "source": "/hero-1600.webp",
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 44.099999994039536,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 80,
+        "lcpMs": 80,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 27.200000002980232,
+        "source": "/hero-800.webp",
+        "lcpMs": 88,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 37.5,
+        "source": "/hero-800.webp",
+        "firstContentfulPaintMs": 80,
+        "lcpMs": 80,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 37.5,
+        "source": "/hero-800.webp",
+        "firstContentfulPaintMs": 80,
+        "lcpMs": 88,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 34.3999999910593,
+        "source": "/hero-800.webp",
+        "lcpMs": 88,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 37,
+        "source": "/hero-800.webp",
+        "firstContentfulPaintMs": 72,
+        "lcpMs": 72,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 27.600000008940697,
+        "source": "/hero-800.webp",
+        "lcpMs": 72,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 32.5,
+        "source": "/hero-800.webp",
+        "lcpMs": 76,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 28.599999994039536,
+        "source": "/hero-800.webp",
+        "lcpMs": 72,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 46.900000005960464,
+        "source": "/hero-800.webp",
+        "firstContentfulPaintMs": 76,
+        "lcpMs": 76,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 33.3999999910593,
+        "source": "/hero-800.webp",
+        "lcpMs": 76,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 40.30000001192093,
+        "source": "/hero-1600.webp",
+        "lcpMs": 76,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 44.5,
+        "source": "/hero-1600.webp",
+        "lcpMs": 72,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 34.80000001192093,
+        "source": "/hero-1600.webp",
+        "lcpMs": 72,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 41.5,
+        "source": "/hero-1600.webp",
+        "lcpMs": 76,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 43.8999999910593,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 64,
+        "lcpMs": 64,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 39.70000000298023,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 80,
+        "lcpMs": 80,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 39.900000005960464,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 68,
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 33.099999994039536,
+        "source": "/hero-1600.webp",
+        "lcpMs": 88,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "decodeMs": 49.599999994039536,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 64,
+        "lcpMs": 64,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "decodeMs": 33.70000000298023,
+        "source": "/hero-1600.webp",
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 1,
+        "completionMs": 415.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2.4000000059604645,
+        "completionMs": 415.20000000298023
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2.5,
+        "completionMs": 415.90000000596046
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 1,
+        "completionMs": 416.3999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 1.199999988079071,
+        "completionMs": 413.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2,
+        "completionMs": 408.8999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 1.3999999910593033,
+        "completionMs": 413.09999999403954
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 0.3999999910593033,
+        "completionMs": 416.3999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 0.29999999701976776,
+        "completionMs": 412.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 1.2000000029802322,
+        "completionMs": 409.29999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2,
+        "completionMs": 411.3999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 2.2000000029802322,
+        "completionMs": 412.8999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 2,
+        "completionMs": 412.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2.0999999940395355,
+        "completionMs": 413.5
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 1.4000000059604645,
+        "completionMs": 411
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 1.2999999970197678,
+        "completionMs": 413.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 2.2000000029802322,
+        "completionMs": 411.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 2.2000000029802322,
+        "completionMs": 412.09999999403954
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "timerDelayMs": 1.8999999910593033,
+        "completionMs": 411.19999998807907
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "timerDelayMs": 1.4000000059604645,
+        "completionMs": 411.1000000089407
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.19999998807907104
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.10000000894069672
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "ackMs": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.100000008940697
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 11.400000005960464
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 10.700000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 10.600000008940697
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 12.200000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 11.600000008940697
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 12
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.700000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.200000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 11.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 10.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 12
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 11.299999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 10.700000002980232
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 10.899999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 12
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "baseline",
+      "metrics": {
+        "usefulMs": 11.299999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.700000002980232
+      },
+      "failures": []
+    }
+  ],
+  "summary": [
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 41.79999999701977,
+          "min": 41.099999994039536,
+          "max": 42.30000001192093,
+          "p95": 42.30000001192093
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 5082,
+      "inputTokens": 10100,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 41.8999999910593,
+          "min": 41.400000005960464,
+          "max": 42.29999999701977,
+          "p95": 42.29999999701977
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 6875,
+      "inputTokens": 10919,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.1000000089407,
+          "min": 41.6000000089407,
+          "max": 43.1000000089407,
+          "p95": 43.1000000089407
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 14942,
+      "inputTokens": 10096,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.099999994039536,
+          "min": 41.79999999701977,
+          "max": 43.20000000298023,
+          "p95": 43.20000000298023
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 6808,
+      "inputTokens": 10919,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 4.299999997019768,
+          "min": 4.0999999940395355,
+          "max": 5.100000008940697,
+          "p95": 5.100000008940697
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 59,
+      "textHash": "4e5b33524b2312b8cd6b9da3e8902318ce3e7a3846959b0eb17fc0e3ebe0fdf4",
+      "elapsedMs": 4428,
+      "inputTokens": 10082,
+      "outputTokens": 19,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 4.200000002980232,
+          "min": 3.5,
+          "max": 6.0999999940395355,
+          "p95": 6.0999999940395355
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 126,
+      "textHash": "d9e99e20657db693fc43c39f35ad5c4770bf68bb7533d882f4dd3f5f00f2ff09",
+      "elapsedMs": 3995,
+      "inputTokens": 10870,
+      "outputTokens": 33,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "react-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.7000000029802322,
+          "min": 3.2000000029802322,
+          "max": 5.800000011920929,
+          "p95": 5.800000011920929
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 59,
+      "textHash": "4e5b33524b2312b8cd6b9da3e8902318ce3e7a3846959b0eb17fc0e3ebe0fdf4",
+      "elapsedMs": 8138,
+      "inputTokens": 10082,
+      "outputTokens": 19,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 4,
+          "min": 3.0999999940395355,
+          "max": 4.399999991059303,
+          "p95": 4.399999991059303
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 126,
+      "textHash": "d9e99e20657db693fc43c39f35ad5c4770bf68bb7533d882f4dd3f5f00f2ff09",
+      "elapsedMs": 13099,
+      "inputTokens": 10874,
+      "outputTokens": 33,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "react-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.299999997019768,
+          "min": 9,
+          "max": 10.399999991059303,
+          "p95": 10.399999991059303
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 380,
+      "textHash": "8afa162911cd5ac5fb8e10c86c4e5d589efe445059931215955c62a978ebd574",
+      "elapsedMs": 6163,
+      "inputTokens": 10112,
+      "outputTokens": 121,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.700000002980232,
+          "min": 8.899999991059303,
+          "max": 9.900000005960464,
+          "p95": 9.900000005960464
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 377,
+      "textHash": "8819743ed5f108467ac3c9f6792e4c20fc57921ca86af7370997489383281e2f",
+      "elapsedMs": 8495,
+      "inputTokens": 11412,
+      "outputTokens": 120,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "database-performance",
+        "backend-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.5,
+          "min": 9.099999994039536,
+          "max": 10.400000005960464,
+          "p95": 10.400000005960464
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 387,
+      "textHash": "7b9bc3e1ffaf101ad01c84ad12acca098a45e6bcb4e2b4585c4688fd3a307f67",
+      "elapsedMs": 8427,
+      "inputTokens": 10112,
+      "outputTokens": 120,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.899999991059303,
+          "min": 9.200000002980232,
+          "max": 10.399999991059303,
+          "p95": 10.399999991059303
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 359,
+      "textHash": "161c6e80073fa1a43a1f11f2db543ea078e723383fd51abd0e23e4f6cb40003c",
+      "elapsedMs": 21270,
+      "inputTokens": 11412,
+      "outputTokens": 116,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "database-performance",
+        "backend-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 29.900000005960464,
+          "min": 27.400000005960464,
+          "max": 50.5,
+          "p95": 50.5
+        },
+        "lcpMs": {
+          "median": 108,
+          "min": 80,
+          "max": 116,
+          "p95": 116
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 213,
+      "textHash": "b19308ce16b9da09453032f9ae63575f27097a119da6ca815a0e6f76c4ef295d",
+      "elapsedMs": 5986,
+      "inputTokens": 10117,
+      "outputTokens": 73,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 38.70000000298023,
+          "min": 26.099999994039536,
+          "max": 55,
+          "p95": 55
+        },
+        "lcpMs": {
+          "median": 128,
+          "min": 100,
+          "max": 168,
+          "p95": 168
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 252,
+      "textHash": "a348045d2360a1e9032013585579f60c85d1947d68711a57dad08b421f7277e3",
+      "elapsedMs": 5971,
+      "inputTokens": 11133,
+      "outputTokens": 88,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 39.5,
+          "min": 31,
+          "max": 44.099999994039536,
+          "p95": 44.099999994039536
+        },
+        "lcpMs": {
+          "median": 80,
+          "min": 76,
+          "max": 84,
+          "p95": 84
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 213,
+      "textHash": "b19308ce16b9da09453032f9ae63575f27097a119da6ca815a0e6f76c4ef295d",
+      "elapsedMs": 5986,
+      "inputTokens": 10117,
+      "outputTokens": 73,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 34.6000000089407,
+          "min": 34.099999994039536,
+          "max": 42.8999999910593,
+          "p95": 42.8999999910593
+        },
+        "lcpMs": {
+          "median": 76,
+          "min": 68,
+          "max": 84,
+          "p95": 84
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 252,
+      "textHash": "a348045d2360a1e9032013585579f60c85d1947d68711a57dad08b421f7277e3",
+      "elapsedMs": 5971,
+      "inputTokens": 11133,
+      "outputTokens": 88,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 34.3999999910593,
+          "min": 27.200000002980232,
+          "max": 46.900000005960464,
+          "p95": 46.900000005960464
+        },
+        "lcpMs": {
+          "median": 76,
+          "min": 72,
+          "max": 88,
+          "p95": 88
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 281,
+      "textHash": "0544408eb36caca370977d9bcd7739a91c7db041b29ef00fd254d8672125dd57",
+      "elapsedMs": 6364,
+      "inputTokens": 10117,
+      "outputTokens": 96,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 33.3999999910593,
+          "min": 27.600000008940697,
+          "max": 37.5,
+          "p95": 37.5
+        },
+        "lcpMs": {
+          "median": 76,
+          "min": 72,
+          "max": 88,
+          "p95": 88
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 291,
+      "textHash": "4d0d3d6122b5bd77733ac65666262a24e31753d25c8940ba2e07b17e0a176ce2",
+      "elapsedMs": 5668,
+      "inputTokens": 11131,
+      "outputTokens": 97,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 41.5,
+          "min": 33.099999994039536,
+          "max": 49.599999994039536,
+          "p95": 49.599999994039536
+        },
+        "lcpMs": {
+          "median": 76,
+          "min": 64,
+          "max": 88,
+          "p95": 88
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 281,
+      "textHash": "0544408eb36caca370977d9bcd7739a91c7db041b29ef00fd254d8672125dd57",
+      "elapsedMs": 6364,
+      "inputTokens": 10117,
+      "outputTokens": 96,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 39.70000000298023,
+          "min": 33.70000000298023,
+          "max": 44.5,
+          "p95": 44.5
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 68,
+          "max": 80,
+          "p95": 80
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 291,
+      "textHash": "4d0d3d6122b5bd77733ac65666262a24e31753d25c8940ba2e07b17e0a176ce2",
+      "elapsedMs": 5668,
+      "inputTokens": 11131,
+      "outputTokens": 97,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "235df8cf9241a89b78ba334fd87dd80e48949549b94466c0259f5322ba914fce",
+      "elapsedMs": 7127,
+      "inputTokens": 10088,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "235df8cf9241a89b78ba334fd87dd80e48949549b94466c0259f5322ba914fce",
+      "elapsedMs": 6892,
+      "inputTokens": 10909,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "fab0637f97e5447e7c6373b32c3fd2e73df87ebf24200468f4b24e3d80f77808",
+      "elapsedMs": 5012,
+      "inputTokens": 10090,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "235df8cf9241a89b78ba334fd87dd80e48949549b94466c0259f5322ba914fce",
+      "elapsedMs": 5626,
+      "inputTokens": 10909,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 258,
+      "textHash": "babc55afe00c8cd2a9e48334f0adb4e4bb1ad8a743cc00304fdeee6fb509df64",
+      "elapsedMs": 6241,
+      "inputTokens": 10064,
+      "outputTokens": 65,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 258,
+      "textHash": "babc55afe00c8cd2a9e48334f0adb4e4bb1ad8a743cc00304fdeee6fb509df64",
+      "elapsedMs": 5678,
+      "inputTokens": 10607,
+      "outputTokens": 65,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "memory-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 258,
+      "textHash": "b9deb8cd87a1a3eb388f212f13335829e1306acf78bbd977b481666d5a4ca024",
+      "elapsedMs": 5462,
+      "inputTokens": 10064,
+      "outputTokens": 65,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 257,
+      "textHash": "e24855d3f164d6fd30cd0600557ae0ca870dcd74317d1b650237070126a7b849",
+      "elapsedMs": 5544,
+      "inputTokens": 10607,
+      "outputTokens": 66,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "memory-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 1,
+          "min": 0.29999999701976776,
+          "max": 1.199999988079071,
+          "p95": 1.199999988079071
+        },
+        "completionMs": {
+          "median": 415.5,
+          "min": 412.79999999701977,
+          "max": 416.3999999910593,
+          "p95": 416.3999999910593
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 180,
+      "textHash": "3c5563550ee49eaae98cb3f41067c97b760abef8795fd5fd1f432fe1dde5c6f2",
+      "elapsedMs": 5481,
+      "inputTokens": 10087,
+      "outputTokens": 49,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 2,
+          "min": 1.2000000029802322,
+          "max": 2.5,
+          "p95": 2.5
+        },
+        "completionMs": {
+          "median": 413.09999999403954,
+          "min": 408.8999999910593,
+          "max": 415.90000000596046,
+          "p95": 415.90000000596046
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 239,
+      "textHash": "1dd053c1ddd1b9bcf7e52806fd8dd453e3053edb217f37b4d11575668d9ff628",
+      "elapsedMs": 5466,
+      "inputTokens": 11055,
+      "outputTokens": 73,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "rendering-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 2,
+          "min": 1.2999999970197678,
+          "max": 2.2000000029802322,
+          "p95": 2.2000000029802322
+        },
+        "completionMs": {
+          "median": 412.79999999701977,
+          "min": 411.1000000089407,
+          "max": 413.79999999701977,
+          "p95": 413.79999999701977
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 293,
+      "textHash": "db0431d061cd2313de54c7694ff5b4cab5beb50aa2b108dd9bc8dad7aaee1bb3",
+      "elapsedMs": 5990,
+      "inputTokens": 10091,
+      "outputTokens": 86,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 2,
+          "min": 1.4000000059604645,
+          "max": 2.2000000029802322,
+          "p95": 2.2000000029802322
+        },
+        "completionMs": {
+          "median": 411.3999999910593,
+          "min": 411,
+          "max": 413.5,
+          "p95": 413.5
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 180,
+      "textHash": "210835e859ad71d843ab76c37b626e042aed764b0258551a407b716b556ab487",
+      "elapsedMs": 5000,
+      "inputTokens": 11057,
+      "outputTokens": 49,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "rendering-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0.09999999403953552,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 536,
+      "textHash": "103a1a66e730e7ef0eb37b5e559ba995108e3e6cd45c6aad9422dd8034e223e7",
+      "elapsedMs": 6910,
+      "inputTokens": 10103,
+      "outputTokens": 127,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0.09999999403953552,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 508,
+      "textHash": "d99a541f60f5253e84773e78d8089b5440311895c924c6ad2a493f18a748541e",
+      "elapsedMs": 8232,
+      "inputTokens": 11674,
+      "outputTokens": 126,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "doherty-threshold",
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 521,
+      "textHash": "78b3f47f152e4727db93e651d1145d471e403ef7d030aa672374a8b154655d6e",
+      "elapsedMs": 6910,
+      "inputTokens": 10103,
+      "outputTokens": 128,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.10000000894069672,
+          "min": 0,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 517,
+      "textHash": "55fc08ce2ca6c96bb6e5104cf3642bb1880cbecf8a1457c695b365a7c3b0cd05",
+      "elapsedMs": 6680,
+      "inputTokens": 11672,
+      "outputTokens": 127,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "doherty-threshold",
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 5083,
+      "inputTokens": 10119,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 7115,
+      "inputTokens": 10940,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 5545,
+      "inputTokens": 10121,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 4174,
+      "inputTokens": 10940,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.600000008940697,
+          "min": 10.700000002980232,
+          "max": 12,
+          "p95": 12
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 368,
+      "textHash": "ddd78b68fb6bd86b5cb59ab874d70ab26cf939c57ab2bbf263db99b282fbacd7",
+      "elapsedMs": 5200,
+      "inputTokens": 10092,
+      "outputTokens": 77,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.200000002980232,
+          "min": 10.600000008940697,
+          "max": 12.200000002980232,
+          "p95": 12.200000002980232
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 313,
+      "textHash": "3169f4733c35df96ff8f80cc7e16c4a066d2a57320e2cec47cd1c3a8d75acfa8",
+      "elapsedMs": 6471,
+      "inputTokens": 10930,
+      "outputTokens": 70,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "progressive-page-rendering"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.299999997019768,
+          "min": 10.700000002980232,
+          "max": 12,
+          "p95": 12
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 368,
+      "textHash": "ddd78b68fb6bd86b5cb59ab874d70ab26cf939c57ab2bbf263db99b282fbacd7",
+      "elapsedMs": 5372,
+      "inputTokens": 10092,
+      "outputTokens": 77,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.700000002980232,
+          "min": 10.899999991059303,
+          "max": 12,
+          "p95": 12
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 285,
+      "textHash": "78aa6b5c4976986591197ce656250ae735a0dd8e1db2a4e5743dfa2d122c9da7",
+      "elapsedMs": 6289,
+      "inputTokens": 10928,
+      "outputTokens": 62,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "progressive-page-rendering"
+      ]
+    }
+  ],
+  "conditions": "Offline Chromium fixture, 1000x800. Fresh context per sample. DPR 1 and 2 for hero. Small synthetic datasets. Timings are local, retainedListeners counts callbacks, payloadBytes is serialized UTF-8. No field inference.",
+  "allHostsEvaluated": false,
+  "allCasesEvaluated": true,
+  "complete": true
+}

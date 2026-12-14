@@ -1,37 +1,53 @@
-# Runnable performance labs
+# Reproducible performance labs
 
-These local reference applications demonstrate patterns in the skills. They contain intentionally poor baseline behavior and hand-authored improved variants. They are development fixtures, not production servers or evidence that an agent automatically achieves the same result on another application.
+These development fixtures illustrate how to prove a speedup, catch a correctness regression and bound an unattainable target. Hooks never start them.
+
+## Two offline experiments
+
+```bash
+npm run bench:speedup -- --size 30000 --pairs 7
+npm run bench:bound
+node plugins/performance-engineering/scripts/prove-speedup.mjs validation/private/speedup/direct.json --require-100x
+node plugins/performance-engineering/scripts/prove-speedup.mjs validation/private/bound/overlap.json
+```
+
+The [lookup](report-lookup.mjs) uses a deterministic distribution with repeated and missing IDs, duplicate rows and different tenants. A repeated linear scan, sorted search, hash index and dense direct indexing all include construction and JSON serialization. Alternate execution order, retain all trials and compare the expected output digest and unchanged input. Direct indexing falls back to a map on sparse keys. The speed factor is specific to size, workload and environment. A smaller dataset can favor a different design.
+
+The [negative control](../scripts/benchmark-bound.mjs) requires two results and an earliest legal completion 120 ms after start. Compare serial work, concurrent reads and overlapping the reads with that mandatory interval. The acceptance check imposes the lower bound. External systems require independent evidence for such a rule. The second command with `--require-100x` should exit 1 on this fixture. A benchmark miss alone proves no such impossibility.
+
+## Browser and HTTP
 
 ```bash
 npm ci
 npm run labs:assets
 npx playwright install chromium
-npm run bench:labs -- --assert-budgets
+npm run bench:labs -- --assert-budgets --output validation/private/labs.json
 ```
 
-For manual inspection: `npm run labs:start`, then open the printed loopback URL. Choose `variant=baseline|improved` and `case=loading|assets|interaction` in the URL.
+For manual inspection, start `npm run labs:start` and open the loopback URL. Choose `variant=baseline|improved` and `case=loading|assets|interaction`. The hand-authored variants demonstrate specific techniques. The [paired implementations](../evals/README.md) measure agent-written code separately.
 
-| Case | Same inputs | Measured outcome | Correctness guard |
-|---|---|---|---|
-| Loading | 100 ms primary, 650 ms optional synthetic response delays | Navigation to primary DOM update | Optional failure retains primary; both variants retain the shell |
-| Images | Same generated artwork, same 800 px rendered slot | Encoded image response bytes | Real browser decodes both; dimensions/aspect ratio stay valid |
-| Interaction | 120 synthetic 1 ms CPU work units | Double-frame acknowledgment proxy | Both variants complete all 120 units; completion is also recorded |
-| HTTP caching | Same public representation | Conditional GET returns bodyless 304 | Only one body transfer |
-| Concurrent writes | Two fixed synthetic identities and a versioned preference | Actual HTTP status and stored revision | Tabs, restart, missing/stale preconditions, lost reply and idempotent retry |
-| History restore | Account scope changes in another tab | Actual `pageshow.persisted` and refreshed scope | Private region masked on pagehide and revalidated before being shown |
+| Case | Measured outcome | Guard |
+|---|---|---|
+| Loading | Navigation to primary DOM update and both regions ready | Same 100 ms primary and 650 ms optional delays, both finish. Test either failure independently. |
+| Images | Encoded body bytes from the same artwork | Real decode at the same 800 × 450 CSS geometry |
+| Interaction | Double-frame feedback proxy and full completion | Both variants complete all 120 work units |
+| HTTP | Bodyless conditional 304 and transferred responses | Matching and nonmatching validators |
+| Writes | Status, entity revision and receipt replay | Concurrent tabs, restart, malformed bodies, preconditions, lost response, later writes and scope |
+| History | Real `pageshow.persisted` after back navigation | Mask on exit, switch accounts, then sign out in another tab |
 
-The benchmark interleaves variants over five fresh browser contexts each, reports median/range, and uses Chromium's full headless channel. Its headless-shell delegate disables bfcache; claiming restore coverage from that mode would be incorrect. Real history navigation uses `history.back()` and waits for the restored state rather than expecting a new load event.
+Five fresh-context trials per variant alternate ordering. Use full headless Chromium with bfcache enabled. A handler simulation cannot verify restoration. The DOM timestamp and double-frame callback are local proxies. Use browser traces and field data for LCP and INP. An encoded-byte reduction does not measure page latency.
 
-The fixtures use no external service. The server binds to loopback and its fixed bearer identities are only teaching data. The in-memory mutation store demonstrates predicates and replay behavior within one process; production needs equivalent durable, atomic storage across instances and real authentication/authorization.
+The server binds to loopback with two synthetic identities. The store is in-memory and its receipt history is bounded. A production system requires real authentication, authorization, a conflict policy and durable atomic persistence across instances.
 
-## Optional regression budgets
+## Budgets
 
-`labs/budgets.json` defines loose synthetic-fixture limits for primary-content timing, image response bytes and acknowledgment proxy. The separate **Optional browser performance labs** GitHub workflow runs these only when dispatched and uploads the result. Hooks never run it.
+[Configuration](budgets.json) selects metrics and ceilings per scenario. The scorer validates complete trials and even-sample medians. Additional guards cover all page regions and interaction completion. The manually dispatched Performance labs workflow runs synthetic browser checks, implementation controls, hooks, positive and negative proof examples and public source verification. CI never needs model credentials.
 
-An optional [Lighthouse CI configuration](lighthouserc.cjs) provides LCP/CLS/TBT warning thresholds. With the lab server running, an explicitly chosen installer can execute:
+An optional [Lighthouse CI configuration](lighthouserc.cjs) provides LCP, CLS and TBT warnings. With the fixture server running and a compatible browser, collect and assert locally. No upload step is needed.
 
 ```bash
-npx --yes @lhci/cli@0.15.1 autorun --config=./labs/lighthouserc.cjs
+npx --yes @lhci/cli@0.15.1 collect --config=./labs/lighthouserc.cjs
+npx --yes @lhci/cli@0.15.1 assert --config=./labs/lighthouserc.cjs
 ```
 
-It configures no remote report upload. Adapt thresholds to the actual product and target conditions. The custom DOM/double-frame metrics are not LCP or field INP. Transferred image bytes do not by themselves quantify page-speed improvement. Check the published validation report for the browser/runtime and exact observed results.
+The [validation report](../docs/validation-v1.0.0.md) records the environments, timings and limits.

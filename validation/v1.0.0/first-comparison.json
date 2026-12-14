@@ -1,0 +1,1493 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "0661dda97058966460025c35bcd33c84bfb7875ec11d5b1b094742cbb6a2d4a4",
+  "browser": "156.0.8078.4",
+  "checkHash": "a88fde09ba97f24a296cc066112923e19067ebf0dadcc087404bffd62800edae",
+  "fixturesHash": "2276fdea120f5915f60f75c6ae419b0980d8b839748e2329955c3ca0b51095bd",
+  "trials": 5,
+  "source": "async function solution(primary, optional, publish, secondary, optionalError) {\n  const primaryPromise = primary();\n  const optionalPromise = optional();\n\n  const primaryValue = await primaryPromise;\n  publish(primaryValue);\n\n  try {\n    const optionalValue = await optionalPromise;\n    secondary(optionalValue);\n  } catch (error) {\n    optionalError(error);\n  }\n}",
+  "arm": "plugin",
+  "case": "cold-entry",
+  "iteration": 1,
+  "observations": [
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 10.899999991059303
+      },
+      "failures": [
+        "unhandled early rejection"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 12.200000002980232
+      },
+      "failures": [
+        "unhandled early rejection"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.5
+      },
+      "failures": [
+        "unhandled early rejection"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 11.699999988079071
+      },
+      "failures": [
+        "unhandled early rejection"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "plugin",
+      "metrics": {
+        "usefulMs": 10.800000011920929
+      },
+      "failures": [
+        "unhandled early rejection"
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 41.70000000298023,
+          "min": 41.5,
+          "max": 43.1000000089407,
+          "p95": 43.1000000089407
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 233,
+      "textHash": "fb59b1c92da305b6b07ffd3f6462488fd8980ec89393b8d142da74877181d44c",
+      "elapsedMs": 6659,
+      "inputTokens": 10096,
+      "outputTokens": 153,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.30000001192093,
+          "min": 41.5,
+          "max": 42.900000005960464,
+          "p95": 42.900000005960464
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 4611,
+      "inputTokens": 10868,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.19999998807907,
+          "min": 42,
+          "max": 42.3999999910593,
+          "p95": 42.3999999910593
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 11193,
+      "inputTokens": 10096,
+      "outputTokens": 60,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "waterfall",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.20000000298023,
+          "min": 41.599999994039536,
+          "max": 43.099999994039536,
+          "p95": 43.099999994039536
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 228,
+      "textHash": "e04ee3944b4163dd02008bd5cad197cdea8b72b5451157e9a32e899ea0a1c2ae",
+      "elapsedMs": 5946,
+      "inputTokens": 10868,
+      "outputTokens": 122,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.7999999970197678,
+          "min": 3.2000000029802322,
+          "max": 4.4000000059604645,
+          "p95": 4.4000000059604645
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 147,
+      "textHash": "a44b8c7bb16b024a9d0a23d5c5c5f7b2207c7f9b85ad496f2d81f932405fbb93",
+      "elapsedMs": 4688,
+      "inputTokens": 10084,
+      "outputTokens": 39,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.5,
+          "min": 3.5,
+          "max": 4.299999997019768,
+          "p95": 4.299999997019768
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 126,
+      "textHash": "d9e99e20657db693fc43c39f35ad5c4770bf68bb7533d882f4dd3f5f00f2ff09",
+      "elapsedMs": 4354,
+      "inputTokens": 10852,
+      "outputTokens": 33,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "react-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.3999999910593033,
+          "min": 3.2999999970197678,
+          "max": 4.0999999940395355,
+          "p95": 4.0999999940395355
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 59,
+      "textHash": "4e5b33524b2312b8cd6b9da3e8902318ce3e7a3846959b0eb17fc0e3ebe0fdf4",
+      "elapsedMs": 5629,
+      "inputTokens": 10084,
+      "outputTokens": 19,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "react-table",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.7000000029802322,
+          "min": 3.4000000059604645,
+          "max": 4.799999997019768,
+          "p95": 4.799999997019768
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 126,
+      "textHash": "d9e99e20657db693fc43c39f35ad5c4770bf68bb7533d882f4dd3f5f00f2ff09",
+      "elapsedMs": 6606,
+      "inputTokens": 10850,
+      "outputTokens": 33,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "react-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 10.199999988079071,
+          "min": 9.400000005960464,
+          "max": 10.200000002980232,
+          "p95": 10.200000002980232
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 360,
+      "textHash": "0b5496c2ac968f8c84235146b41b642b34fa26f23f9448fc4add20a373e234ec",
+      "elapsedMs": 6339,
+      "inputTokens": 10112,
+      "outputTokens": 116,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 10.099999994039536,
+          "min": 9.899999991059303,
+          "max": 10.299999997019768,
+          "p95": 10.299999997019768
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 377,
+      "textHash": "8819743ed5f108467ac3c9f6792e4c20fc57921ca86af7370997489383281e2f",
+      "elapsedMs": 5337,
+      "inputTokens": 11332,
+      "outputTokens": 120,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "database-performance",
+        "backend-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.799999997019768,
+          "min": 9.199999988079071,
+          "max": 10,
+          "p95": 10
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 377,
+      "textHash": "2688c29b0bd3d37281b93d97165aa56b9425e576bf3c1be1026f20bbd959bc59",
+      "elapsedMs": 11832,
+      "inputTokens": 10112,
+      "outputTokens": 118,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "n-plus-one",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 9.599999994039536,
+          "min": 9.299999997019768,
+          "max": 9.900000005960464,
+          "p95": 9.900000005960464
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 358,
+      "textHash": "ce2d1a5ad1a3b61623a41831a0d88d7ea94272a1ff645a428578498b866b2272",
+      "elapsedMs": 24395,
+      "inputTokens": 11330,
+      "outputTokens": 114,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "database-performance",
+        "backend-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 28.900000005960464,
+          "min": 23.5,
+          "max": 39.1000000089407,
+          "p95": 39.1000000089407
+        },
+        "lcpMs": {
+          "median": 84,
+          "min": 76,
+          "max": 88,
+          "p95": 88
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 252,
+      "textHash": "a348045d2360a1e9032013585579f60c85d1947d68711a57dad08b421f7277e3",
+      "elapsedMs": 4951,
+      "inputTokens": 10117,
+      "outputTokens": 88,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 39.400000005960464,
+          "min": 33.79999999701977,
+          "max": 43.5,
+          "p95": 43.5
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 64,
+          "max": 92,
+          "p95": 92
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 281,
+      "textHash": "3aade07a68329cb773d63f3636277179fec0fd896e9e41866bcc35a88ec7879a",
+      "elapsedMs": 6594,
+      "inputTokens": 11094,
+      "outputTokens": 96,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 36.8999999910593,
+          "min": 28.299999997019768,
+          "max": 60.20000000298023,
+          "p95": 60.20000000298023
+        },
+        "lcpMs": {
+          "median": 88,
+          "min": 68,
+          "max": 116,
+          "p95": 116
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 252,
+      "textHash": "a348045d2360a1e9032013585579f60c85d1947d68711a57dad08b421f7277e3",
+      "elapsedMs": 4951,
+      "inputTokens": 10117,
+      "outputTokens": 88,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 40.3999999910593,
+          "min": 35.3999999910593,
+          "max": 46.5,
+          "p95": 46.5
+        },
+        "lcpMs": {
+          "median": 76,
+          "min": 68,
+          "max": 112,
+          "p95": 112
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 281,
+      "textHash": "3aade07a68329cb773d63f3636277179fec0fd896e9e41866bcc35a88ec7879a",
+      "elapsedMs": 6594,
+      "inputTokens": 11094,
+      "outputTokens": 96,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 28.100000008940697,
+          "min": 25,
+          "max": 33.400000005960464,
+          "p95": 33.400000005960464
+        },
+        "lcpMs": {
+          "median": 80,
+          "min": 72,
+          "max": 96,
+          "p95": 96
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 235,
+      "textHash": "bb0649cc5d8f562636304e8b40b1f7b3b9d826133cf1445722c18e3b495c4831",
+      "elapsedMs": 30526,
+      "inputTokens": 10119,
+      "outputTokens": 77,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 35.400000005960464,
+          "min": 24.400000005960464,
+          "max": 38,
+          "p95": 38
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 72,
+          "max": 108,
+          "p95": 108
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 283,
+      "textHash": "43781284fff1bf037e37f0a5a3a419c9b0a1acfa63a222acdabe5557f8cdfea2",
+      "elapsedMs": 9159,
+      "inputTokens": 11094,
+      "outputTokens": 98,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "arm": "baseline",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 36,
+          "min": 29.799999997019768,
+          "max": 44.1000000089407,
+          "p95": 44.1000000089407
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 68,
+          "max": 96,
+          "p95": 96
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 235,
+      "textHash": "bb0649cc5d8f562636304e8b40b1f7b3b9d826133cf1445722c18e3b495c4831",
+      "elapsedMs": 30526,
+      "inputTokens": 10119,
+      "outputTokens": 77,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "hero",
+      "iteration": 1,
+      "dpr": 2,
+      "arm": "plugin",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 41.900000005960464,
+          "min": 30.80000001192093,
+          "max": 43.20000000298023,
+          "p95": 43.20000000298023
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 72,
+          "max": 84,
+          "p95": 84
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 283,
+      "textHash": "43781284fff1bf037e37f0a5a3a419c9b0a1acfa63a222acdabe5557f8cdfea2",
+      "elapsedMs": 9159,
+      "inputTokens": 11094,
+      "outputTokens": 98,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "asset-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "fab0637f97e5447e7c6373b32c3fd2e73df87ebf24200468f4b24e3d80f77808",
+      "elapsedMs": 5954,
+      "inputTokens": 10090,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "235df8cf9241a89b78ba334fd87dd80e48949549b94466c0259f5322ba914fce",
+      "elapsedMs": 6185,
+      "inputTokens": 10860,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 419,
+      "textHash": "106966c8297cd0ff2677164f55eeee6a05bb61fe98b5a5d5f790c2308bb3f002",
+      "elapsedMs": 6033,
+      "inputTokens": 10090,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "search",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 415,
+      "textHash": "235df8cf9241a89b78ba334fd87dd80e48949549b94466c0259f5322ba914fce",
+      "elapsedMs": 7988,
+      "inputTokens": 10860,
+      "outputTokens": 103,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 258,
+      "textHash": "b9deb8cd87a1a3eb388f212f13335829e1306acf78bbd977b481666d5a4ca024",
+      "elapsedMs": 6938,
+      "inputTokens": 10066,
+      "outputTokens": 65,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 261,
+      "textHash": "2341852f25692c4928b65c88784c3d34cb3696de6b63706da39b74928cd933d7",
+      "elapsedMs": 8804,
+      "inputTokens": 10562,
+      "outputTokens": 68,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "memory-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 261,
+      "textHash": "c02e3f10e352674ff042bf112ff48f99b22450c9c1a9d2c21e500c2efe1a66ff",
+      "elapsedMs": 5862,
+      "inputTokens": 10062,
+      "outputTokens": 68,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "retention",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 261,
+      "textHash": "2341852f25692c4928b65c88784c3d34cb3696de6b63706da39b74928cd933d7",
+      "elapsedMs": 6048,
+      "inputTokens": 10560,
+      "outputTokens": 68,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "memory-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 1.699999988079071,
+          "min": 1.300000011920929,
+          "max": 2.2999999970197678,
+          "p95": 2.2999999970197678
+        },
+        "completionMs": {
+          "median": 413.6000000089407,
+          "min": 413.29999999701977,
+          "max": 416.8999999910593,
+          "p95": 416.8999999910593
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 180,
+      "textHash": "210835e859ad71d843ab76c37b626e042aed764b0258551a407b716b556ab487",
+      "elapsedMs": 5662,
+      "inputTokens": 10089,
+      "outputTokens": 49,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 1.0999999940395355,
+          "min": 0.20000000298023224,
+          "max": 1.4000000059604645,
+          "p95": 1.4000000059604645
+        },
+        "completionMs": {
+          "median": 418.5,
+          "min": 415.70000000298023,
+          "max": 420,
+          "p95": 420
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 236,
+      "textHash": "fb305d6602eaba3204bceb20806a3ff1c772dd0a7081ac3dd3fee00e8f2aec33",
+      "elapsedMs": 5567,
+      "inputTokens": 11009,
+      "outputTokens": 62,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "rendering-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 1.7000000029802322,
+          "min": 1.2999999970197678,
+          "max": 2.0999999940395355,
+          "p95": 2.0999999940395355
+        },
+        "completionMs": {
+          "median": 414.5,
+          "min": 412.59999999403954,
+          "max": 417.09999999403954,
+          "p95": 417.09999999403954
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 180,
+      "textHash": "210835e859ad71d843ab76c37b626e042aed764b0258551a407b716b556ab487",
+      "elapsedMs": 5374,
+      "inputTokens": 10089,
+      "outputTokens": 49,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "long-task",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 0.9000000059604645,
+          "min": 0.29999999701976776,
+          "max": 1.199999988079071,
+          "p95": 1.199999988079071
+        },
+        "completionMs": {
+          "median": 413.70000000298023,
+          "min": 412.3999999910593,
+          "max": 415.09999999403954,
+          "p95": 415.09999999403954
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 180,
+      "textHash": "3c5563550ee49eaae98cb3f41067c97b760abef8795fd5fd1f432fe1dde5c6f2",
+      "elapsedMs": 4265,
+      "inputTokens": 11009,
+      "outputTokens": 49,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "rendering-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0,
+          "max": 0.10000000894069672,
+          "p95": 0.10000000894069672
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 515,
+      "textHash": "6c51481a6e46265b1bdb98ddec119eb9af3550ae7509817d0b81cacada8bba3b",
+      "elapsedMs": 5707,
+      "inputTokens": 10103,
+      "outputTokens": 125,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 499,
+      "textHash": "4cdf7e834ef9dae88c950a43c154d7d10aa52aa875b7bc1fd1acf64106483b50",
+      "elapsedMs": 6408,
+      "inputTokens": 11610,
+      "outputTokens": 128,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "doherty-threshold",
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0.10000000894069672,
+          "p95": 0.10000000894069672
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 515,
+      "textHash": "6c51481a6e46265b1bdb98ddec119eb9af3550ae7509817d0b81cacada8bba3b",
+      "elapsedMs": 6912,
+      "inputTokens": 10109,
+      "outputTokens": 125,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "optimistic",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0,
+          "max": 0.10000000894069672,
+          "p95": 0.10000000894069672
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 460,
+      "textHash": "652df6dce0e4a51f651fb3ea4cf46bd39deea0a4404cf4abc3c6e3de1b2e5d50",
+      "elapsedMs": 5578,
+      "inputTokens": 11610,
+      "outputTokens": 120,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "doherty-threshold",
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 4012,
+      "inputTokens": 10119,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 137,
+      "textHash": "b77358652bc147ac24b8f035dfe457d1fe6935200c10fa8c6d0f74206f55e6e2",
+      "elapsedMs": 5038,
+      "inputTokens": 10889,
+      "outputTokens": 41,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 137,
+      "textHash": "b77358652bc147ac24b8f035dfe457d1fe6935200c10fa8c6d0f74206f55e6e2",
+      "elapsedMs": 4336,
+      "inputTokens": 10123,
+      "outputTokens": 41,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "large-data",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 163,
+      "textHash": "209c5e1f6f29576e28204b2a8071389a04241c8898caa657848e658a35c13835",
+      "elapsedMs": 4834,
+      "inputTokens": 10889,
+      "outputTokens": 47,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "data-performance"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.700000002980232,
+          "min": 10.5,
+          "max": 12.200000002980232,
+          "p95": 12.200000002980232
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 368,
+      "textHash": "ddd78b68fb6bd86b5cb59ab874d70ab26cf939c57ab2bbf263db99b282fbacd7",
+      "elapsedMs": 5402,
+      "inputTokens": 10092,
+      "outputTokens": 77,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.299999997019768,
+          "min": 11.200000002980232,
+          "max": 12.100000008940697,
+          "p95": 12.100000008940697
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 398,
+      "textHash": "b89ddc428fb8fd25c02677a2ede154b9c0b151da388df36e0f6ce705797c6340",
+      "elapsedMs": 7303,
+      "inputTokens": 10816,
+      "outputTokens": 85,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "progressive-page-rendering"
+      ]
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "baseline",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.400000005960464,
+          "min": 10.400000005960464,
+          "max": 11.899999991059303,
+          "p95": 11.899999991059303
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 425,
+      "textHash": "8e7ac1b6951d09aae5beb2c89fe3ad2da45852fb612e49a6c96bfc79814e8bad",
+      "elapsedMs": 6026,
+      "inputTokens": 10094,
+      "outputTokens": 93,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": null
+    },
+    {
+      "host": "codex",
+      "case": "cold-entry",
+      "iteration": 1,
+      "dpr": 1,
+      "arm": "plugin",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.5,
+          "min": 10.800000011920929,
+          "max": 12.200000002980232,
+          "p95": 12.200000002980232
+        }
+      },
+      "failures": [
+        "unhandled early rejection"
+      ],
+      "correct": false,
+      "sourceBytes": 364,
+      "textHash": "baebf5941c40720aa0f968c8dbbdb331ed391de14dcf6fc252c9ed8784da5cc1",
+      "elapsedMs": 4926,
+      "inputTokens": 10816,
+      "outputTokens": 79,
+      "hostVersion": "codex-cli 0.159.3",
+      "model": "gpt-6-luna",
+      "reportedModel": null,
+      "domains": [
+        "progressive-page-rendering"
+      ]
+    }
+  ],
+  "note": "First complete calibration and Codex comparison before the skills were refined. All arms retained in summary. One generated function attached its optional rejection handler after awaiting primary work. The next candidate requires immediate attachment."
+}

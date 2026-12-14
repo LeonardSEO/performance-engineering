@@ -1,30 +1,30 @@
-![Performance Engineering: Make fast feel instant. Nine skills, two agents, three advisory hooks and zero runtime dependencies.](assets/banner.svg)
-
-```bash
-npx plugins add LeonardSEO/performance-engineering
-```
+![Performance Engineering. Twelve skills, two hosts, three advisory hooks and zero runtime package dependencies.](assets/banner.svg)
 
 [![Checks](https://github.com/LeonardSEO/performance-engineering/actions/workflows/checks.yml/badge.svg)](https://github.com/LeonardSEO/performance-engineering/actions/workflows/checks.yml)
 [![Release](https://img.shields.io/github/v/release/LeonardSEO/performance-engineering?color=c4fa75)](https://github.com/LeonardSEO/performance-engineering/releases/latest)
 [![MIT license](https://img.shields.io/badge/license-MIT-c4fa75)](LICENSE)
 
-**Give your coding agent a performance workflow—from the first request to the final frame.**
+**Ask for a faster app. The plugin gives Codex and Claude Code a 100× target and makes the evidence part of the task.**
 
-Performance Engineering brings nine focused skills to **Codex** and **Claude Code**. Find the bottleneck, choose the relevant guidance, preserve correctness, and verify the result. A framework-independent web/fullstack core covers data, backend work, page loading, assets, feedback and rendering. React/Next.js and React Native get dedicated specialists.
+Performance Engineering 1.0.0 has one router, eleven specialists and three advisory hooks. Describe the problem in English or Dutch. The workflow identifies what the user is waiting for, measures the baseline, tries different designs and implements the fastest verified option in scope. It protects functionality, accuracy, authorization and reliability.
 
-[Install](#install) · [Explore the skills](#nine-skills-one-workflow) · [See the evidence](#measured-and-reviewable) · [Get the release](https://github.com/LeonardSEO/performance-engineering/releases/latest)
+[Install](#install) · [Choose a skill](#twelve-skills) · [Check a 100× claim](#prove-the-speedup) · [Read the evidence](docs/validation-v1.0.0.md) · [Release status](docs/release-checklist.md)
 
-## Build apps that respond
+## How it works
 
-- **Useful content sooner.** Keep the page shell available and reveal independent sections as they become ready.
-- **Feedback on every interaction.** Apply safe optimistic updates, recover from failures, and show truthful progress.
-- **Less avoidable work.** Diagnose request waterfalls, N+1 queries, heavy resources and main-thread stalls.
-- **Correctness throughout.** Preserve authorization, tenant boundaries, cache scope and write ordering.
-- **Guidance when it matters.** Lightweight hooks suggest relevant skills without launching an audit or blocking a tool.
+> De rapportage is langzaam. Zorg dat het volledige rapport sneller klaar is en bewijs wat de wijziging oplevert.
+
+At **8 seconds** for the complete report, the target is **80 ms**, even when the user gives no factor. Compare at least two designs, for example replacing repeated scans with an index or changing the data layout. Include setup, serialization and required writes in the timer. Verify equivalent output and failures. Recheck the new bottleneck if the first improvement falls short.
+
+A faster acknowledgment is useful for feedback. It cannot establish earlier completion of the report. If the contract requires 120 ms before any valid completion, that rule caps this example at about 66.7×. A dependency that happened to take 120 ms in one trace gives no such proof. With no demonstrated bound, report the best verified factor and what remains unknown. Review-only requests remain read-only.
 
 ## Install
 
-The command at the top detects supported agents. Choose one explicitly:
+To install the version available from GitHub, let the installer detect supported hosts.
+
+```bash
+npx plugins add LeonardSEO/performance-engineering
+```
 
 ### Codex
 
@@ -32,7 +32,7 @@ The command at the top detects supported agents. Choose one explicitly:
 npx plugins add LeonardSEO/performance-engineering --target codex
 ```
 
-Open a new session, then use `/hooks` to review and trust the plugin's three hook definitions. Codex requires this normal trust review before hooks execute. Skills are also available for direct use.
+Open a new session and use `/hooks` to review the three hook definitions. Updated definitions can require renewed trust. You can also invoke the skills directly.
 
 ### Claude Code
 
@@ -40,7 +40,7 @@ Open a new session, then use `/hooks` to review and trust the plugin's three hoo
 npx plugins add LeonardSEO/performance-engineering --target claude-code
 ```
 
-Open a new session or use Claude Code's plugin reload flow.
+Open a new session or use the plugin reload flow.
 
 <details>
 <summary>Native marketplace installation</summary>
@@ -59,52 +59,53 @@ claude plugin marketplace add LeonardSEO/performance-engineering
 claude plugin install performance-engineering@performance-engineering
 ```
 
-For local Claude development, use `claude --plugin-dir ./plugins/performance-engineering`.
-
 </details>
 
-**Requirements:** Node.js **22+** on the agent's execution PATH and a host version with plugin/command-hook support. Tested versions are listed in the [validation report](docs/validation-v0.2.0.md).
+To try a **local checkout** before publication, run `npx plugins add .` from its root, or launch `claude --plugin-dir ./plugins/performance-engineering`. The native ZIP contains a plugin directory. The submission ZIP additionally contains the portable root manifest. Use the native package for the tested Codex hook loader. See [format compatibility](docs/hooks.md#tested-codex-format-limitation).
 
-The installed plugin has **zero runtime package dependencies**. It needs no MCP server, API key or additional account. Use the browser, server and device tooling already available in your project; missing profilers lead to explicit verification steps and evidence limits.
+Use Node.js **22+** on the host’s execution PATH and a host with plugin and command-hook support. The runtime has **zero package dependencies**. It needs no separate service, MCP server or plugin API key. Model evaluations use your own host sessions. Development labs and packaging checks have separate prerequisites.
 
-## Nine skills. One workflow.
+<a id="nine-skills-one-workflow"></a>
+## Twelve skills
 
-![The performance router connects six framework-independent domains and two framework-specific specialists.](assets/skill-map.svg)
+![The router leads to nine general domains and two framework specialists.](assets/skill-map.svg)
 
-Start with `performance-engineering` for a broad problem. For a known bottleneck, go straight to its owner.
+Start with the router for an unexplained delay, or go straight to the specialist that owns the bottleneck. All twelve entry points share the [100× workflow](plugins/performance-engineering/skills/performance-engineering/references/hundredfold.md). Load just the relevant diagnostic recipes.
 
-| Skill | Ask it to… |
+| Skill | When to use it |
 |---|---|
-| [performance-engineering](plugins/performance-engineering/skills/performance-engineering/SKILL.md) | Diagnose a slow journey, establish a baseline and organize comparable verification |
-| [data-performance](plugins/performance-engineering/skills/data-performance/SKILL.md) | Remove request waterfalls, scope caches, bound concurrency and handle stale results |
-| [backend-performance](plugins/performance-engineering/skills/backend-performance/SKILL.md) | Investigate API latency, N+1 queries, pools, query plans and server resources |
-| [progressive-page-rendering](plugins/performance-engineering/skills/progressive-page-rendering/SKILL.md) | Reveal a useful shell and ready regions while preserving complete-record boundaries |
-| [asset-performance](plugins/performance-engineering/skills/asset-performance/SKILL.md) | Improve critical image/font discovery, CSS/JS delivery, bundles and HTTP caching |
-| [doherty-threshold](plugins/performance-engineering/skills/doherty-threshold/SKILL.md) | Acknowledge input, reconcile optimistic changes and make waiting understandable |
-| [rendering-performance](plugins/performance-engineering/skills/rendering-performance/SKILL.md) | Profile main-thread work, layout, paint, lists and interruptible motion |
-| [react-performance](plugins/performance-engineering/skills/react-performance/SKILL.md) | Apply version-aware React/Next.js streaming, hydration and render guidance |
-| [react-native-performance](plugins/performance-engineering/skills/react-native-performance/SKILL.md) | Diagnose native startup, JS/UI frames, lists, memory and Hermes behavior |
+| [performance-engineering](plugins/performance-engineering/skills/performance-engineering/SKILL.md) | Diagnose a slow journey, isolate the critical wait and organize equivalent verification |
+| [data-performance](plugins/performance-engineering/skills/data-performance/SKILL.md) | Remove request waterfalls, scope caches and reconcile concurrent reads and writes |
+| [backend-performance](plugins/performance-engineering/skills/backend-performance/SKILL.md) | Break down API tails, pool waits, service dependencies and server resources |
+| [progressive-page-rendering](plugins/performance-engineering/skills/progressive-page-rendering/SKILL.md) | Reveal ready sections and restore pages without showing stale account data |
+| [asset-performance](plugins/performance-engineering/skills/asset-performance/SKILL.md) | Investigate LCP, discovery, images, fonts, bundles, compression and HTTP caching |
+| [doherty-threshold](plugins/performance-engineering/skills/doherty-threshold/SKILL.md) | Acknowledge actions, show truthful progress and recover failed changes |
+| [rendering-performance](plugins/performance-engineering/skills/rendering-performance/SKILL.md) | Trace INP, layout, paint, scrolling, motion and main-thread scheduling |
+| [memory-performance](plugins/performance-engineering/skills/memory-performance/SKILL.md) | Find retaining paths and separate managed heap, native allocations and RSS |
+| [database-performance](plugins/performance-engineering/skills/database-performance/SKILL.md) | Inspect plans, N+1, locks, indexes and deep pagination |
+| [performance-testing](plugins/performance-engineering/skills/performance-testing/SKILL.md) | Design benchmarks, measure load, compare distributions and enforce budgets |
+| [react-performance](plugins/performance-engineering/skills/react-performance/SKILL.md) | Analyze React and Next.js rendering, hydration and streaming using installed versions |
+| [react-native-performance](plugins/performance-engineering/skills/react-native-performance/SKILL.md) | Profile startup, JS and UI frames, lists, memory and Hermes on release devices |
 
-Each domain owns its rules. Detailed references load when needed, and shared measurement guidance keeps the evidence consistent.
+The optional [read-only investigator](plugins/performance-engineering/agents/perf-investigator.md) can review supplied evidence in Claude Code when explicitly requested. Other hosts can use the [same brief](plugins/performance-engineering/skills/performance-engineering/references/investigator.md) directly.
 
 ## Try it on a real problem
 
 **Codex**
 
 ```text
-Use $performance-engineering:performance-engineering to investigate this slow dashboard.
-Find the dominant wait, preserve tenant isolation, and compare equivalent measurements.
+Use $performance-engineering:performance-engineering to speed up this slow dashboard.
+Preserve tenant isolation. Show me the measurements and any remaining limits.
 ```
 
 **Claude Code**
 
 ```text
 /performance-engineering:performance-engineering
-Investigate this slow dashboard. Find the dominant wait, preserve tenant isolation,
-and compare equivalent measurements.
+Speed up this dashboard. Preserve tenant isolation and verify the full journey.
 ```
 
-More starting points:
+These everyday requests also exercise automatic routing.
 
 - “Keep useful sections available while optional reports load.”
 - “Make this toggle respond immediately and preserve the latest saved value when requests finish out of order.”
@@ -112,74 +113,54 @@ More starting points:
 - “Profile this Next.js interaction before adding memoization.”
 - “Investigate React Native startup using release-device evidence.”
 
+## Prove the speedup
+
+Use the [report template](plugins/performance-engineering/skills/performance-engineering/references/report.md). For fixed-work latency, the bundled offline calculator accepts [paired trial records](plugins/performance-engineering/skills/performance-engineering/references/speedup-input.md). Run from the installed plugin root.
+
+```bash
+node scripts/prove-speedup.mjs evidence.json --require-100x
+```
+
+It checks the declared work, conditions, timing uncertainty and correctness guards. It requires at least five matched pairs in both orders. Each timer-adjusted pair must reach 100× for that claim to pass. Exit 1 means the requested factor was unproven, exit 2 means invalid evidence. Inspect original data, trace attribution and lower-bound assumptions separately. A benchmark on one workload cannot guarantee the same result elsewhere.
+
+From a source checkout, try both a successful optimization and a deliberately constrained operation with no extra packages.
+
+```bash
+npm run bench:speedup
+npm run bench:bound
+node plugins/performance-engineering/scripts/prove-speedup.mjs validation/private/speedup/direct.json
+node plugins/performance-engineering/scripts/prove-speedup.mjs validation/private/bound/overlap.json
+```
+
 ## Make every interaction count
 
-![Five Doherty rules: acknowledge taps, show safe changes immediately, start useful work early, reveal stable skeletons and show truthful progress.](assets/interaction-playbook.svg)
+![Acknowledge taps, show safe changes immediately, start useful work early, reveal stable skeletons and show truthful progress.](assets/interaction-playbook.svg)
 
-The commonly cited **400 ms** Doherty figure is a heuristic. The workflow distinguishes immediate acknowledgment, useful results, persisted completion and motion duration. Recovery, keyboard access and reduced motion belong to the same interaction design.
+The commonly cited 400 ms Doherty figure is a heuristic. Measure acknowledgment, usable results and persisted completion separately. Preserve recovery, keyboard access and reduced motion.
 
 ## Hooks that stay in scope
 
-| Event | What you get |
+| Event | Behavior |
 |---|---|
-| `SessionStart` | A short route guide and root-package stack detection |
-| `UserPromptSubmit` | English/Dutch performance intent routes to at most two relevant skills |
-| `PostToolUse` | Supported structured file changes can introduce a newly relevant domain |
+| `SessionStart` | A compact guide, the speed target and root-package detection |
+| `UserPromptSubmit` | English or Dutch performance intent selects at most two skills |
+| `PostToolUse` | Supported edits can introduce a newly relevant domain |
 
-The shared deterministic Node engine reads bounded project metadata and explicitly affected files. The nearest package determines the relevant stack; `.tsx` alone does not establish React Native. Unknown shell effects remain unknown.
+The hooks advise. They never run benchmarks, install packages, contact services, execute project code or write into your repository. They cap startup context at 1,000 characters, targeted advice at 3,000 and command time at two seconds. Irrelevant prompts skip state. Duplicate guidance does not rewrite it. Session restart or compaction restores eligibility. See [execution and privacy](docs/hooks.md).
 
-Context is capped at **1,000 characters** at startup and **3,000 characters** per targeted suggestion. Domain suggestions are deduplicated per session and restored after compaction. Each hook has a **two-second timeout** and fails open.
-
-Hooks do not run benchmarks, install packages, make network requests, execute project code or write into your project. Their local state contains bounded deduplication metadata; prompts and source code are not retained. See [execution, privacy and compatibility](docs/hooks.md).
-
-To retain skills while silencing advisory output:
-
-```bash
-PERFORMANCE_ENGINEERING_HOOKS=off codex
-# or
-PERFORMANCE_ENGINEERING_HOOKS=off claude
-```
-
-PowerShell: set `$env:PERFORMANCE_ENGINEERING_HOOKS = "off"` before launch. Host plugin controls are also available.
+To silence hooks while keeping the skills available, launch the host with `PERFORMANCE_ENGINEERING_HOOKS=off`. For example, use `PERFORMANCE_ENGINEERING_HOOKS=off codex` or `PERFORMANCE_ENGINEERING_HOOKS=off claude`. In PowerShell, set `$env:PERFORMANCE_ENGINEERING_HOOKS = "off"` first.
 
 ## Measured and reviewable
 
-| Evidence | Observed result |
-|---|---|
-| Hook-process benchmark | **83.15 ms p95** across **45** local macOS samples, including fresh Node startup |
-| Deterministic tests | **19 tests**, passing on **Linux, macOS and Windows** with Node 22 |
-| Installation | Universal, explicit Codex and explicit Claude routes verified against actual installed files |
-| Native hosts | Both agents receive guidance after a real scratch-file write; Codex uses normal reviewed hook trust |
-| Agent behavior | **24 historical paired reviews + 12 targeted v0.2.0 reviews** covering six scenarios in both agents |
+In a [synthetic 50,000-ID report](docs/validation-v1.0.0.md#default-100-target), Codex chose the 100× goal without a factor in the prompt. Indexing cut the median from 6,199.05 ms to 11.10 ms (558.47×). In a second experiment, a mandatory delay capped the possible gain at 1.76×. Each result applies to its specific workload.
 
-The controlled local hook run met the 100 ms p95 target. Another local run reached 180.94 ms p95; [all observations are retained](validation/hook-benchmark-v0.2.0-history.json). Process startup and host conditions matter. Website and application speed gains require comparable measurements of the application itself.
-
-Read the [full validation report](docs/validation-v0.2.0.md) and [sanitized agent responses](validation/agent-results.json) for methods, earlier diagnostic runs and residual model-output warnings. Baseline agents already handle many issues well. These results support the stated checks; they do not establish a universal percentage improvement or guarantee instruction following.
-
-## Runnable examples and v0.2.0 improvements
-
-The router now recognizes requests such as “Add lazy loading to images below the fold” and “Optimaliseer afbeeldingen voor mobiel”. New recipes cover hero/offscreen media, optional editors, ETag/304 revalidation, `scheduler.yield()` with a fallback, history restoration and durable mutation recovery.
-
-| Controlled local reference case | Baseline median | Improved median |
-|---|---:|---:|
-| Primary-content DOM update | 661.40 ms | 109.60 ms |
-| Encoded image response bytes | 320,535 bytes | 17,500 bytes |
-| Double-frame feedback proxy | 141.40 ms | 64.00 ms |
-
-These are **hand-authored synthetic reference variants**, with five trials each, rather than a causal estimate of installing the plugin. Both interaction variants complete 120 work units; scheduling prioritizes feedback and can lengthen total completion. The timing proxies are separate from LCP and field INP. See [conditions, raw trials and limits](validation/labs-v0.2.0.json).
-
-```bash
-npm ci
-npm run labs:assets
-npx playwright install chromium
-npm run bench:labs -- --assert-budgets
-```
-
-The [labs](labs/README.md) also verify real conditional HTTP responses, concurrent/restarted writers, replay after a lost reply and actual bfcache restoration after a scope change. A manually dispatched browser CI workflow enforces configurable synthetic budgets; hooks never run it. Native context compaction has been exercised in both agents on macOS.
+- The [bilingual corpus](evals/bilingual.json) includes 248 prompts split evenly across English and Dutch, including 104 expected silences. The [legacy cases](evals/routing.json) remain separate.
+- The [labs](labs/README.md) measure complete reports, page readiness, asset bytes, feedback, completion, history restoration and write recovery. The [agent evaluation](evals/README.md) checks model-produced solutions independently.
+- The [validation report](docs/validation-v1.0.0.md) distinguishes observed gains, failed checks, host coverage and outstanding release gates. The [changelog](CHANGELOG.md) covers the single-cycle roadmap.
 
 ## Update or remove
 
-Rerun the matching `npx plugins add` command to refresh a universal installation. Native installations use the host lifecycle:
+Rerun the matching installer command to refresh a universal installation. Inspect the host’s plugin list before removing a registration made by another installer.
 
 ```bash
 # Codex
@@ -193,27 +174,22 @@ claude plugin disable performance-engineering@performance-engineering
 claude plugin uninstall performance-engineering@performance-engineering
 ```
 
-Codex also provides app controls for enabling/disabling plugins. Changed hook definitions can require renewed trust review. Inspect the host's plugin list before removing a registration made by another installer.
-
-**Compatibility:** the tested Codex 0.163.0 runtime uses `.codex-plugin/plugin.json`; Claude uses `.claude-plugin/plugin.json`. Codex skips hooks for the portable root-manifest format on that version. The generated portable export manifest is therefore separate at `packaging/portable-plugin.json`. [Details](docs/hooks.md#tested-codex-format-limitation).
-
 ## Contribute a measured improvement
 
 ```bash
 npm ci
 npm run generate
 npm run check
-npm run bench:hooks
+npm run eval:routing
+npm run bench:hooks -- --assert-budgets
+npm run build:release -- --submission --out validation/private/dist
+npm run verify:release
 ```
 
-Identity and version metadata come from `plugin.meta.json`. Generation synchronizes native manifests, the portable export manifest, hook configurations and both marketplace catalogs. Explicit authenticated evaluations and native/installer smoke tests are documented in [validation](docs/validation-v0.2.0.md) and the [evaluation methodology](evals/README.md).
-
-Bring a concrete journey, a reproducible fixture or a measured before/after result. Keep scope proportional, preserve the existing stack, and explain what the evidence establishes. The [SVG artwork](assets/README.md) is editable and available for sharing under the repository's MIT license.
-
-If the workflow helps you ship a useful improvement, **star the repository and share the measured result**.
+`plugin.meta.json` holds the identity and version. Generation synchronizes native manifests, hook configurations, marketplace catalogs and the portable export. The archive verifier also requires Python 3. See the [release checklist](docs/release-checklist.md) for other checks and [editable artwork](assets/README.md) for the diagrams.
 
 ## License and acknowledgments
 
 Published by **Leonard van Hemert**, free of charge under the [MIT license](LICENSE).
 
-Built on public guidance from [Addy Osmani](https://github.com/addyosmani/web-quality-skills), [Vercel](https://github.com/vercel-labs/agent-skills), [Callstack](https://github.com/callstackincubator/agent-skills) and [Doherty Threshold](https://github.com/LeonardSEO/doherty-threshold). [Upstream licenses](licenses/) · [Pinned sources](docs/sources.lock.json).
+Built on guidance from [Addy Osmani](https://github.com/addyosmani/web-quality-skills), [Vercel](https://github.com/vercel-labs/agent-skills), [Callstack](https://github.com/callstackincubator/agent-skills) and [Doherty Threshold](https://github.com/LeonardSEO/doherty-threshold). [Upstream licenses](licenses/) · [Pinned sources](docs/sources.lock.json).

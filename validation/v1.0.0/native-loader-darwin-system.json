@@ -1,0 +1,12 @@
+{
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "version": "1.0.0",
+  "platform": "darwin",
+  "node": "v24.24.0",
+  "codex": "codex-cli 0.159.3",
+  "claude": "2.1.312 (Claude Code)",
+  "codexInstalledSkills": 12,
+  "claudeNativeValidation": true,
+  "claudeNativeInstallation": true,
+  "limits": "Native CLI loading/installation only. No authenticated model turn or Codex hook trust was bypassed. Cross-OS live-agent behavior remains a separate test."
+}

@@ -95,12 +95,20 @@
     "prompt": "Voorkom een cache stampede bij databasequeries.",
     "includes": [
       "backend-performance"
+    ],
+    "allowed": [
+      "database-performance",
+      "data-performance"
     ]
   },
   {
     "prompt": "Optimize image loading.\n\nFILE app.js\nfetch('/api/data')",
     "includes": [
       "asset-performance"
+    ],
+    "excludes": [
+      "backend-performance",
+      "data-performance"
     ]
   },
   {

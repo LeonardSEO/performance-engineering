@@ -1,0 +1,241 @@
+{
+  "version": "1.0.0",
+  "conditions": "v24.24.0 / darwin / arm64 / loopback-free synthetic clock contract",
+  "revision": "09ac328fa4c75db5aa76d93a679ad3c5ddb9469a624f9f89386b31dcfe0100b6",
+  "raw": [
+    {
+      "iteration": 0,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 209.774125
+    },
+    {
+      "iteration": 0,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 177.51425
+    },
+    {
+      "iteration": 0,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 121.154709
+    },
+    {
+      "iteration": 1,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 121.159458
+    },
+    {
+      "iteration": 1,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 177.128875
+    },
+    {
+      "iteration": 1,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 207.887667
+    },
+    {
+      "iteration": 2,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 208.514375
+    },
+    {
+      "iteration": 2,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 180.044959
+    },
+    {
+      "iteration": 2,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 120.441208
+    },
+    {
+      "iteration": 3,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 120.150334
+    },
+    {
+      "iteration": 3,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 184.228292
+    },
+    {
+      "iteration": 3,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 211.656125
+    },
+    {
+      "iteration": 4,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 213.324833
+    },
+    {
+      "iteration": 4,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 177.494209
+    },
+    {
+      "iteration": 4,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 121.819666
+    },
+    {
+      "iteration": 5,
+      "method": "overlap",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 120.788042
+    },
+    {
+      "iteration": 5,
+      "method": "parallel",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 201.78775
+    },
+    {
+      "iteration": 5,
+      "method": "serial",
+      "calls": [
+        30,
+        55
+      ],
+      "values": [
+        60,
+        110
+      ],
+      "ms": 235.452834
+    }
+  ]
+}

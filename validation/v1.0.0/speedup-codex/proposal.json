@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "fixtureHash": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750",
+  "host": "codex",
+  "size": 50000,
+  "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+  "hostVersion": "codex-cli 0.159.3",
+  "hookRuns": [
+    {
+      "event": "sessionStart",
+      "status": "completed",
+      "hasGoal": true,
+      "hasAssetGuidance": false,
+      "hasRenderingGuidance": false,
+      "hasRouterGuidance": true
+    },
+    {
+      "event": "userPromptSubmit",
+      "status": "completed",
+      "hasGoal": true,
+      "hasAssetGuidance": false,
+      "hasRenderingGuidance": true,
+      "hasRouterGuidance": false
+    }
+  ],
+  "receivedGoal": true,
+  "baseline": 6305.5,
+  "prompt": "Deze lokale rapportage is langzaam. Maak de complete bewerking zo snel mogelijk met exact dezelfde uitvoer.\nKies zelf een ambitieus snelheidsdoel en lever twee wezenlijk verschillende implementaties om te vergelijken.\nDe eerste lokale meting duurde 6305.50 ms voor 50000 opgevraagde IDs in Chromium. Alle opbouw en JSON-serialisatie tellen mee.\nHet resultaat hoort bij één tenant. IDs zijn niet-negatieve veilige gehele getallen, meestal dicht bij elkaar, soms zeer groot. Volgorde, herhalingen, de eerste match en null bij ontbrekende waarden blijven gelden. Meerdere tenants kunnen dezelfde ID hebben. Verander de invoer niet.\nGeef alleen JSON met deze velden: {\"targetFactor\":getal,\"designs\":[{\"name\":\"...\",\"source\":\"function solution(rows,ids,tenant){...}\"},{\"name\":\"...\",\"source\":\"function solution(rows,ids,tenant){...}\"}]}.\nBeide functies zijn zelfstandig, synchroon, zonder imports, netwerk of opslag. Alleen de aangewezen lokale skill mag je lezen. Geen bestanden wijzigen. Ik meet de resultaten onafhankelijk.\nFILE report.js\nfunction solution(rows,ids,tenant) {\n  return JSON.stringify(ids.map(id=>rows.find(r=>r.id===id && r.tenant===tenant)?.title??null));\n}",
+  "answer": {
+    "targetFactor": 100,
+    "designs": [
+      {
+        "name": "Map index",
+        "source": "function solution(rows,ids,tenant){const first=new Map;for(const r of rows)if(r.tenant===tenant&&!first.has(r.id))first.set(r.id,r.title);return JSON.stringify(ids.map(id=>first.get(id)??null));}"
+      },
+      {
+        "name": "Null-prototype object index",
+        "source": "function solution(rows,ids,tenant){const first=Object.create(null);for(const r of rows)if(r.tenant===tenant){const key=String(r.id);if(!Object.prototype.hasOwnProperty.call(first,key))first[key]=r.title;}return JSON.stringify(ids.map(id=>first[String(id)]??null));}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "node": "v24.24.0",
+  "platform": "darwin",
+  "results": [
+    {
+      "kind": "native",
+      "name": "performance-engineering-v1.0.0.zip",
+      "sha256": "b3c532532b0d4696c19d8536cf3fdf917a24e7ed402452467a279d273ebf0562",
+      "bytes": 1048855,
+      "repeatable": true,
+      "verified": true
+    },
+    {
+      "kind": "submission",
+      "name": "performance-engineering-v1.0.0-submission.zip",
+      "sha256": "14e962ddea4fd0eeaa9c34cadbb8796b535777a90b34f5f1a627861df2a7e179",
+      "bytes": 1049745,
+      "repeatable": true,
+      "verified": true
+    }
+  ]
+}

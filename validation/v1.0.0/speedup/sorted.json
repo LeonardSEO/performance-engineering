@@ -1,0 +1,261 @@
+{
+  "journey": "In-memory authorized report lookup through complete JSON serialization",
+  "command": "npm run bench:speedup -- --size 30000 --pairs 7",
+  "baselineRevision": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#scan",
+  "precisionMs": 0.001,
+  "approaches": [
+    {
+      "method": "sorted",
+      "evidence": "trials.json#sorted"
+    },
+    {
+      "method": "indexed",
+      "evidence": "trials.json#indexed"
+    },
+    {
+      "method": "direct",
+      "evidence": "trials.json#direct"
+    }
+  ],
+  "candidateRevision": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750#sorted",
+  "pairs": [
+    {
+      "id": "trial-0",
+      "order": "AB",
+      "baseline": {
+        "ms": 2589.646833,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-0"
+      },
+      "candidate": {
+        "ms": 15.373209,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-0"
+      }
+    },
+    {
+      "id": "trial-1",
+      "order": "BA",
+      "baseline": {
+        "ms": 677.206125,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-1"
+      },
+      "candidate": {
+        "ms": 14.867333,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-1"
+      }
+    },
+    {
+      "id": "trial-2",
+      "order": "BA",
+      "baseline": {
+        "ms": 645.938458,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-2"
+      },
+      "candidate": {
+        "ms": 15.031042,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-2"
+      }
+    },
+    {
+      "id": "trial-3",
+      "order": "AB",
+      "baseline": {
+        "ms": 625.965625,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-3"
+      },
+      "candidate": {
+        "ms": 12.677375,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-3"
+      }
+    },
+    {
+      "id": "trial-4",
+      "order": "AB",
+      "baseline": {
+        "ms": 687.085166,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-4"
+      },
+      "candidate": {
+        "ms": 14.444416,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-4"
+      }
+    },
+    {
+      "id": "trial-5",
+      "order": "BA",
+      "baseline": {
+        "ms": 610.180292,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-5"
+      },
+      "candidate": {
+        "ms": 12.616291,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-5"
+      }
+    },
+    {
+      "id": "trial-6",
+      "order": "AB",
+      "baseline": {
+        "ms": 2278.497416,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#scan-6"
+      },
+      "candidate": {
+        "ms": 18.811416,
+        "conditions": "v24.24.0 / darwin / arm64 / Apple M4 / warm process, no reused index, one report",
+        "workload": "f8ac6a8cbb057e046493db55a68cfcbb5669115e47fa74cbd7e14f831ff9f17a",
+        "attempted": 30000,
+        "completed": 30000,
+        "errors": 0,
+        "checks": {
+          "functionality": true,
+          "accuracy": true,
+          "reliability": true,
+          "scope": true
+        },
+        "evidence": "trials.json#sorted-6"
+      }
+    }
+  ]
+}

@@ -17,23 +17,25 @@ export async function startLab(port=0){
    if(url.pathname==='/health')return json(200,{ok:true});
    if(url.pathname==='/lab'||url.pathname==='/'){
     res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'});
-    return res.end(page({variant:url.searchParams.get('variant')==='baseline'?'baseline':'improved',scenario:['assets','interaction'].includes(url.searchParams.get('case'))?url.searchParams.get('case'):'loading',fail:url.searchParams.has('fail')}));
+    return res.end(page({variant:url.searchParams.get('variant')==='baseline'?'baseline':'improved',scenario:['assets','interaction'].includes(url.searchParams.get('case'))?url.searchParams.get('case'):'loading',fail:url.searchParams.has('fail'),primaryFail:url.searchParams.has('primaryFail')}));
    }
-   if(url.pathname==='/api/primary'){await delay(100);return json(200,{label:'Primary content ready',items:[1,2,3]});}
+   if(url.pathname==='/api/primary'){await delay(100);return json(url.searchParams.has('fail')?503:200,{label:'Primary content ready',items:[1,2,3]});}
    if(url.pathname==='/api/optional'){await delay(650);return json(url.searchParams.has('fail')?503:200,{label:'Optional content ready'});}
    if(url.pathname==='/revalidate'){
     const headers={'ETag':'"catalog-v1"','Last-Modified':'Fri, 23 Oct 2026 00:00:00 GMT','Cache-Control':'public, max-age=0, must-revalidate'};
-    if(req.headers['if-none-match']==='"catalog-v1"'){res.writeHead(304,headers);return res.end();}
+    const tags=req.headers['if-none-match']?.split(',').map(s=>s.trim().replace(/^W\//,''));
+    if(tags?.includes(headers.ETag)||tags?.includes('*')){res.writeHead(304,headers);return res.end();}
     counters.revalidationBodies++;return json(200,{items:['public item']},headers);
    }
    if(url.pathname==='/counters')return json(200,counters);
    if(url.pathname==='/preference'){
     // Fixed synthetic test identities, not a production authentication scheme.
-    const tenant={'Bearer fixture-a':'a','Bearer fixture-b':'b'}[req.headers.authorization];
+    const auth=req.headers.authorization;
+    const tenant=auth==='Bearer fixture-a'?'a':auth==='Bearer fixture-b'?'b':null;
     if(!tenant)return json(401,{error:'Fixture identity required'});
     if(req.method==='GET'){const record=store.read(tenant,'preference');return json(200,record,{ETag:`"${record.revision}"`});}
     if(req.method!=='PUT')return json(405,{error:'Use PUT'},{Allow:'GET, PUT'});
-    let body='';for await(const chunk of req){body+=chunk;if(body.length>4096)return json(413,{error:'Too large'});}
+    let body='',bytes=0;req.setEncoding('utf8');for await(const chunk of req){bytes+=Buffer.byteLength(chunk);if(bytes>4096)return json(413,{error:'Too large'});body+=chunk;}
     const {value}=JSON.parse(body);const result=store.write({tenant,id:'preference',value,ifMatch:req.headers['if-match'],mutationId:req.headers['idempotency-key']});
     // Deliberately lose the response AFTER durable-like fixture state changed.
     if(result.status===200&&url.searchParams.has('drop')){res.destroy();return;}
@@ -47,7 +49,7 @@ export async function startLab(port=0){
    return json(404,{error:'Unknown fixture route'});
   }catch{if(!res.headersSent){res.writeHead(400,{'Content-Type':'application/json'});res.end('{"error":"Invalid fixture request"}');}else res.destroy();}
  });
- await new Promise(r=>server.listen(port,'127.0.0.1',r));
+ await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,'127.0.0.1',resolve);});
  return {url:`http://127.0.0.1:${server.address().port}`,close:()=>new Promise((r,j)=>{server.close(e=>e?j(e):r());server.closeAllConnections();})};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){

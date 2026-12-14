@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "method": "direct",
+      "journey": "In-memory authorized report lookup through complete JSON serialization",
+      "pairs": 7,
+      "baselineMs": {
+        "min": 610.180292,
+        "median": 677.206125,
+        "max": 2589.646833
+      },
+      "candidateMs": {
+        "min": 1.9715,
+        "median": 3.397375,
+        "max": 7.333916
+      },
+      "targetMs": 6.77206125,
+      "factor": 199.3321682181096,
+      "weakestPairWithTimerAllowance": 173.50756352786868,
+      "status": "observed-100x",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately."
+    },
+    {
+      "method": "indexed",
+      "journey": "In-memory authorized report lookup through complete JSON serialization",
+      "pairs": 7,
+      "baselineMs": {
+        "min": 610.180292,
+        "median": 677.206125,
+        "max": 2589.646833
+      },
+      "candidateMs": {
+        "min": 4.850625,
+        "median": 5.791292,
+        "max": 9.671
+      },
+      "targetMs": 6.77206125,
+      "factor": 116.93524087543851,
+      "weakestPairWithTimerAllowance": 67.60396118146753,
+      "status": "inconclusive",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately."
+    },
+    {
+      "method": "sorted",
+      "journey": "In-memory authorized report lookup through complete JSON serialization",
+      "pairs": 7,
+      "baselineMs": {
+        "min": 610.180292,
+        "median": 677.206125,
+        "max": 2589.646833
+      },
+      "candidateMs": {
+        "min": 12.616291,
+        "median": 14.867333,
+        "max": 18.811416
+      },
+      "targetMs": 6.77206125,
+      "factor": 45.54993992533833,
+      "weakestPairWithTimerAllowance": 42.97070604246582,
+      "status": "below-target",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately."
+    }
+  ]
+}

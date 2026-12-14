@@ -1,0 +1,28 @@
+{
+  "lighthouseVersion": "12.6.1",
+  "cli": "@lhci/cli@0.15.1",
+  "config": "labs/lighthouserc.cjs",
+  "units": [
+    "ms",
+    "score",
+    "ms"
+  ],
+  "samples": [
+    {
+      "largest-contentful-paint": 1044.5977,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0
+    },
+    {
+      "largest-contentful-paint": 663.55275,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0
+    },
+    {
+      "largest-contentful-paint": 850.5776000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0
+    }
+  ],
+  "assertionResults": []
+}

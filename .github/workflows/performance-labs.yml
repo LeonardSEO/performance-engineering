@@ -1,23 +1,57 @@
-name: Optional browser performance labs
+name: Performance labs
 on:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   browser-labs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run labs:assets
-      - run: npm run bench:labs -- --assert-budgets --output validation/private/ci-labs.json
+      - run: npm run labs:vendor
+      - run: npm run bench:labs -- --assert-budgets --output validation/private/labs.json
+      - run: npm run bench:implementations -- --samples 5
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: synthetic-browser-results
-          path: validation/private/ci-labs.json
+          if-no-files-found: error
+          path: |
+            validation/private/labs.json
+            validation/private/calibration.json
+
+  hook-and-proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm run bench:hooks -- --baseline ab56187425a946a903f31de624a79c051296eb9e --assert-budgets
+      - run: npm run bench:speedup
+      - run: npm run bench:bound
+      - run: npm run verify:sources
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hook-and-proof-results
+          if-no-files-found: error
+          path: |
+            validation/private/hook-benchmark.json
+            validation/private/speedup/
+            validation/private/bound/
+            validation/private/sources.json

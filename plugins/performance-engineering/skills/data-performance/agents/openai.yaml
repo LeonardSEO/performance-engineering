@@ -1,4 +1,4 @@
 interface:
   display_name: "Data Performance"
   short_description: "Fast, scoped, race-safe data loading"
-  default_prompt: "Use $data-performance to diagnose and improve the relevant behavior, preserve correctness, and report verification evidence."
+  default_prompt: "Use $data-performance to pursue 100× speed, preserve correctness and prove the result or limits."

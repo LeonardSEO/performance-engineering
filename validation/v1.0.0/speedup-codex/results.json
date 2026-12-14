@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "fixtureHash": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750",
+  "host": "codex",
+  "size": 50000,
+  "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+  "baseline": {
+    "median": 6199.05000000447,
+    "min": 6038.29999999702,
+    "max": 7063.70000000298,
+    "p95": 7063.70000000298
+  },
+  "receivedGoal": true,
+  "targetFactor": 100,
+  "results": [
+    {
+      "method": 1,
+      "journey": "Complete authorized in-memory report including index and JSON",
+      "pairs": 6,
+      "baselineMs": {
+        "min": 6038.29999999702,
+        "median": 6199.05000000447,
+        "max": 7063.70000000298
+      },
+      "candidateMs": {
+        "min": 9.199999988079071,
+        "median": 11.100000001490116,
+        "max": 18
+      },
+      "targetMs": 61.990500000044705,
+      "factor": 558.4729728984037,
+      "weakestPairWithTimerAllowance": 334.61878453055135,
+      "status": "observed-100x",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately."
+    },
+    {
+      "method": 2,
+      "journey": "Complete authorized in-memory report including index and JSON",
+      "pairs": 6,
+      "baselineMs": {
+        "min": 6038.29999999702,
+        "median": 6199.05000000447,
+        "max": 7063.70000000298
+      },
+      "candidateMs": {
+        "min": 8,
+        "median": 11.100000001490116,
+        "max": 16.100000008940697
+      },
+      "targetMs": 61.990500000044705,
+      "factor": 558.4729728984037,
+      "weakestPairWithTimerAllowance": 436.0246911175688,
+      "status": "observed-100x",
+      "scope": "Declared paired trials only. Review raw data, approach independence, guards and any bound separately."
+    }
+  ]
+}

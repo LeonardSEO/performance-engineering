@@ -1,8 +1,10 @@
 ---
 name: doherty-threshold
-description: "Improve perceived responsiveness of taps, clicks, typing and asynchronous actions with immediate feedback, safe optimistic changes, honest save/error states, and meaningful progress. Use when controls seem unresponsive; request scheduling and skeleton layout have separate domain owners."
+description: "Handle an unresponsive button, optimistic save, pending input, progress, undo or recovery. Use for knop reageert niet, opslaan duurt lang, voortgang ontbreekt and direct feedback. Distinguish immediate acknowledgment from durable success."
 ---
 # Doherty Threshold
+
+**Always pursue [100× faster](../performance-engineering/references/hundredfold.md) for the user's target operation.** Measure first. Test at least two different designs and implement the fastest correct one in scope. Use five or more matched pairs for a 100× claim. Preserve functionality, accuracy and reliability. Report the actual factor and rejected alternatives. If short, prove a bound or say 100× remains unproven. Reviews stay read-only.
 
 Keep the user's action connected to a visible response. The approximately 400 ms Doherty figure is a design heuristic, not a universal scientific cliff, API deadline, or Core Web Vitals threshold.
 
@@ -23,6 +25,8 @@ Read [Feedback and recovery](references/feedback-and-recovery.md) for async cont
 Delay an extra loader's onset roughly 150–250 ms for normally fast actions, and cancel its timer on completion or replacement. A known slow cold region may have an immediate skeleton. Never withhold available results or errors to satisfy a minimum spinner duration.
 
 Keep motion small and interruptible, preserve focus and labels, and support reduced motion. [Rendering performance](../rendering-performance/SKILL.md) owns animation mechanics.
+
+For autosave, inline tables, search, uploads, exports, offline drafts, bulk actions and undo, use [interaction patterns](references/interaction-patterns.md). Choose what can be shown immediately and what requires authoritative confirmation before changing the control.
 
 ## Verify
 

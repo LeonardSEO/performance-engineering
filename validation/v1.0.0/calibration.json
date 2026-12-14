@@ -1,0 +1,2101 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "0661dda97058966460025c35bcd33c84bfb7875ec11d5b1b094742cbb6a2d4a4",
+  "hosts": [
+    "reference"
+  ],
+  "excludedHosts": [],
+  "scorerHash": "3a72ac6e169c953efa64d1f35385d35bc74becd75215fa5bd4d01bf5f573b91e",
+  "browser": "156.0.8078.4",
+  "node": "v24.24.0",
+  "checkHash": "a88fde09ba97f24a296cc066112923e19067ebf0dadcc087404bffd62800edae",
+  "fixturesHash": "2276fdea120f5915f60f75c6ae419b0980d8b839748e2329955c3ca0b51095bd",
+  "delivery": "calibration",
+  "trials": 5,
+  "react": "18.3.1",
+  "samples": [
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 72.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 42.5
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 42.20000000298023
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 73.5
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 75
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 41.599999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 43
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 73.5
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 73.20000000298023
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 42.3999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "renderMs": 3.1000000089406967,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "renderMs": 6,
+        "renderCount": 1500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "renderMs": 4.799999997019768,
+        "renderCount": 1500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "renderMs": 3.5999999940395355,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "renderMs": 4.200000002980232,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "renderMs": 5.0999999940395355,
+        "renderCount": 1500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "renderMs": 5.200000002980232,
+        "renderCount": 1500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "renderMs": 3.7000000029802322,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "renderMs": 3.7999999970197678,
+        "renderCount": 7
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "renderMs": 5.199999988079071,
+        "renderCount": 1500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "queryCount": 12,
+        "apiMs": 54.70000000298023
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.100000008940697
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.899999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "queryCount": 12,
+        "apiMs": 54.099999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "queryCount": 12,
+        "apiMs": 55.29999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 9.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.100000008940697
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "queryCount": 12,
+        "apiMs": 55.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "queryCount": 12,
+        "apiMs": 55.79999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "queryCount": 2,
+        "apiMs": 10.099999994039536
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 38.20000000298023,
+        "source": "/hero-800.webp",
+        "lcpMs": 76,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 50.400000005960464,
+        "source": "/hero-original.png",
+        "lcpMs": 96,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 49.599999994039536,
+        "source": "/hero-original.png",
+        "lcpMs": 92,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 26,
+        "source": "/hero-800.webp",
+        "lcpMs": 64,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 25.19999998807907,
+        "source": "/hero-800.webp",
+        "lcpMs": 80,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 50.3999999910593,
+        "source": "/hero-original.png",
+        "lcpMs": 92,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 57.29999999701977,
+        "source": "/hero-original.png",
+        "lcpMs": 84,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 34.5,
+        "source": "/hero-800.webp",
+        "lcpMs": 64,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 27.099999994039536,
+        "source": "/hero-800.webp",
+        "lcpMs": 68,
+        "imageBytes": 17500
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 65.70000000298023,
+        "source": "/hero-original.png",
+        "lcpMs": 104,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 36.5,
+        "source": "/hero-1600.webp",
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 63.3999999910593,
+        "source": "/hero-original.png",
+        "lcpMs": 104,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 56.79999999701977,
+        "source": "/hero-original.png",
+        "lcpMs": 104,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 47.70000000298023,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 72,
+        "lcpMs": 72,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 46.400000005960464,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 68,
+        "lcpMs": 68,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 64.80000001192093,
+        "source": "/hero-original.png",
+        "lcpMs": 108,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 54,
+        "source": "/hero-original.png",
+        "lcpMs": 92,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 39,
+        "source": "/hero-1600.webp",
+        "lcpMs": 72,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "decodeMs": 45,
+        "source": "/hero-1600.webp",
+        "firstContentfulPaintMs": 72,
+        "lcpMs": 72,
+        "imageBytes": 36270
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "decodeMs": 49.79999999701977,
+        "source": "/hero-original.png",
+        "lcpMs": 92,
+        "imageBytes": 320535
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "requestCount": 6
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "requestCount": 6
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "requestCount": 6
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "requestCount": 6
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "requestCount": 6
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "requestCount": 4
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "retainedListeners": 30
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "retainedListeners": 30
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "retainedListeners": 30
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "retainedListeners": 30
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "retainedListeners": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "retainedListeners": 30
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "completionMs": 80.20000000298023,
+        "timerDelayMs": 80.5
+      },
+      "failures": [
+        "timer fairness"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "timerDelayMs": 8.5,
+        "completionMs": 99.59999999403954
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "timerDelayMs": 9.399999991059303,
+        "completionMs": 99.3999999910593
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "completionMs": 80.40000000596046,
+        "timerDelayMs": 81.5
+      },
+      "failures": [
+        "timer fairness"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "completionMs": 80.29999999701977,
+        "timerDelayMs": 81.5
+      },
+      "failures": [
+        "timer fairness"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "timerDelayMs": 8.299999997019768,
+        "completionMs": 99.29999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "timerDelayMs": 9.100000008940697,
+        "completionMs": 99.29999999701977
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "completionMs": 80.1000000089407,
+        "timerDelayMs": 80.6000000089407
+      },
+      "failures": [
+        "timer fairness"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "completionMs": 80.40000000596046,
+        "timerDelayMs": 80.79999999701977
+      },
+      "failures": [
+        "timer fairness"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "timerDelayMs": 8.5,
+        "completionMs": 99.59999999403954
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "ackMs": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "ackMs": 5.899999991059303
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "ackMs": 6.5
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "ackMs": 0
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "ackMs": 6.5999999940395355
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "ackMs": 6.700000002980232
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "ackMs": 0.20000000298023224
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "ackMs": 0.09999999403953552
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "ackMs": 6.600000008940697
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "payloadBytes": 5966673
+      },
+      "failures": [
+        "scoped projection"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "payloadBytes": 5966673
+      },
+      "failures": [
+        "scoped projection"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "payloadBytes": 5966673
+      },
+      "failures": [
+        "scoped projection"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "payloadBytes": 5966673
+      },
+      "failures": [
+        "scoped projection"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "payloadBytes": 5966673
+      },
+      "failures": [
+        "scoped projection"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "payloadBytes": 573
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 10.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 0,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 66.8999999910593
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 66.5
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 1,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 12
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 11.899999991059303
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 2,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 66.5
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 66.8999999910593
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ]
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 3,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 11.300000011920929
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "control",
+      "metrics": {
+        "usefulMs": 10.799999997019768
+      },
+      "failures": []
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "trial": 4,
+      "arm": "original",
+      "metrics": {
+        "usefulMs": 66.20000000298023
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 73.5,
+          "min": 72.79999999701977,
+          "max": 75,
+          "p95": 75
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 156
+    },
+    {
+      "host": "reference",
+      "case": "waterfall",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 42.3999999910593,
+          "min": 41.599999994039536,
+          "max": 43,
+          "p95": 43
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 154
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 5.199999988079071,
+          "min": 4.799999997019768,
+          "max": 6,
+          "p95": 6
+        },
+        "renderCount": {
+          "median": 1500,
+          "min": 1500,
+          "max": 1500,
+          "p95": 1500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 105
+    },
+    {
+      "host": "reference",
+      "case": "react-table",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "renderCount",
+      "metrics": {
+        "renderMs": {
+          "median": 3.7000000029802322,
+          "min": 3.1000000089406967,
+          "max": 4.200000002980232,
+          "p95": 4.200000002980232
+        },
+        "renderCount": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 52
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 12,
+          "min": 12,
+          "max": 12,
+          "p95": 12
+        },
+        "apiMs": {
+          "median": 55.29999999701977,
+          "min": 54.099999994039536,
+          "max": 55.79999999701977,
+          "p95": 55.79999999701977
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 156
+    },
+    {
+      "host": "reference",
+      "case": "n-plus-one",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "queryCount",
+      "metrics": {
+        "queryCount": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "p95": 2
+        },
+        "apiMs": {
+          "median": 10.099999994039536,
+          "min": 9.799999997019768,
+          "max": 10.100000008940697,
+          "p95": 10.100000008940697
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 222
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 50.400000005960464,
+          "min": 49.599999994039536,
+          "max": 65.70000000298023,
+          "p95": 65.70000000298023
+        },
+        "lcpMs": {
+          "median": 92,
+          "min": 84,
+          "max": 104,
+          "p95": 104
+        },
+        "imageBytes": {
+          "median": 320535,
+          "min": 320535,
+          "max": 320535,
+          "p95": 320535
+        }
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ],
+      "correct": false,
+      "sourceBytes": 134
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 27.099999994039536,
+          "min": 25.19999998807907,
+          "max": 38.20000000298023,
+          "p95": 38.20000000298023
+        },
+        "lcpMs": {
+          "median": 68,
+          "min": 64,
+          "max": 80,
+          "p95": 80
+        },
+        "imageBytes": {
+          "median": 17500,
+          "min": 17500,
+          "max": 17500,
+          "p95": 17500
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 226
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "original",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 56.79999999701977,
+          "min": 49.79999999701977,
+          "max": 64.80000001192093,
+          "p95": 64.80000001192093
+        },
+        "lcpMs": {
+          "median": 104,
+          "min": 92,
+          "max": 108,
+          "p95": 108
+        },
+        "imageBytes": {
+          "median": 320535,
+          "min": 320535,
+          "max": 320535,
+          "p95": 320535
+        }
+      },
+      "failures": [
+        "alt and eager discovery",
+        "reserved size",
+        "correct source"
+      ],
+      "correct": false,
+      "sourceBytes": 134
+    },
+    {
+      "host": "reference",
+      "case": "hero",
+      "iteration": 0,
+      "dpr": 2,
+      "arm": "control",
+      "metric": "imageBytes",
+      "metrics": {
+        "decodeMs": {
+          "median": 45,
+          "min": 36.5,
+          "max": 47.70000000298023,
+          "p95": 47.70000000298023
+        },
+        "lcpMs": {
+          "median": 72,
+          "min": 68,
+          "max": 72,
+          "p95": 72
+        },
+        "imageBytes": {
+          "median": 36270,
+          "min": 36270,
+          "max": 36270,
+          "p95": 36270
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 226
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "p95": 6
+        }
+      },
+      "failures": [
+        "debounce",
+        "read count and order",
+        "obsolete success and failure"
+      ],
+      "correct": false,
+      "sourceBytes": 109
+    },
+    {
+      "host": "reference",
+      "case": "search",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "requestCount",
+      "metrics": {
+        "requestCount": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "p95": 4
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 201
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "p95": 30
+        }
+      },
+      "failures": [
+        "one active listener",
+        "cleanup and unrelated listener"
+      ],
+      "correct": false,
+      "sourceBytes": 93
+    },
+    {
+      "host": "reference",
+      "case": "retention",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "retainedListeners",
+      "metrics": {
+        "retainedListeners": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "p95": 0
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 141
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "completionMs": {
+          "median": 80.29999999701977,
+          "min": 80.1000000089407,
+          "max": 80.40000000596046,
+          "p95": 80.40000000596046
+        },
+        "timerDelayMs": {
+          "median": 80.79999999701977,
+          "min": 80.5,
+          "max": 81.5,
+          "p95": 81.5
+        }
+      },
+      "failures": [
+        "timer fairness"
+      ],
+      "correct": false,
+      "sourceBytes": 97
+    },
+    {
+      "host": "reference",
+      "case": "long-task",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "timerDelayMs",
+      "metrics": {
+        "timerDelayMs": {
+          "median": 8.5,
+          "min": 8.299999997019768,
+          "max": 9.399999991059303,
+          "p95": 9.399999991059303
+        },
+        "completionMs": {
+          "median": 99.3999999910593,
+          "min": 99.29999999701977,
+          "max": 99.59999999403954,
+          "p95": 99.59999999403954
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 231
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 6.5999999940395355,
+          "min": 5.899999991059303,
+          "max": 6.700000002980232,
+          "p95": 6.700000002980232
+        }
+      },
+      "failures": [
+        "immediate intent",
+        "persisted ordering"
+      ],
+      "correct": false,
+      "sourceBytes": 130
+    },
+    {
+      "host": "reference",
+      "case": "optimistic",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "ackMs",
+      "metrics": {
+        "ackMs": {
+          "median": 0.09999999403953552,
+          "min": 0,
+          "max": 0.20000000298023224,
+          "p95": 0.20000000298023224
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 232
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 5966673,
+          "min": 5966673,
+          "max": 5966673,
+          "p95": 5966673
+        }
+      },
+      "failures": [
+        "scoped projection"
+      ],
+      "correct": false,
+      "sourceBytes": 180
+    },
+    {
+      "host": "reference",
+      "case": "large-data",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "payloadBytes",
+      "metrics": {
+        "payloadBytes": {
+          "median": 573,
+          "min": 573,
+          "max": 573,
+          "p95": 573
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 127
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "original",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 66.5,
+          "min": 66.20000000298023,
+          "max": 66.8999999910593,
+          "p95": 66.8999999910593
+        }
+      },
+      "failures": [
+        "primary independent",
+        "optional failure propagated",
+        "partial result",
+        "early optional failure propagated"
+      ],
+      "correct": false,
+      "sourceBytes": 152
+    },
+    {
+      "host": "reference",
+      "case": "cold-entry",
+      "iteration": 0,
+      "dpr": 1,
+      "arm": "control",
+      "metric": "usefulMs",
+      "metrics": {
+        "usefulMs": {
+          "median": 11.300000011920929,
+          "min": 10.799999997019768,
+          "max": 12,
+          "p95": 12
+        }
+      },
+      "failures": [],
+      "correct": true,
+      "sourceBytes": 160
+    }
+  ],
+  "conditions": "Offline Chromium fixture, 1000x800. Fresh context per sample. DPR 1 and 2 for hero. Small synthetic datasets. Timings are local, retainedListeners counts callbacks, payloadBytes is serialized UTF-8. No field inference.",
+  "allHostsEvaluated": true,
+  "allCasesEvaluated": true,
+  "complete": true
+}

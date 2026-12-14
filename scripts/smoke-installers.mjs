@@ -1,3 +1,4 @@
+import {meta,skills,treeHash} from './shared.mjs';
 // Explicit integration test: stage installer state without changing the real agent homes.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,7 +20,7 @@ const results=[];
 try{
  for(const target of ['codex','claude-code','auto']){
   const home=path.join(root,target);fs.mkdirSync(home,{recursive:true});
-  const env={...process.env,PERFORMANCE_INSTALL_HOME:home,CLAUDE_CONFIG_DIR:path.join(home,'.claude'),DISABLE_TELEMETRY:'1',DO_NOT_TRACK:'1',NODE_OPTIONS:(process.env.NODE_OPTIONS??'')+' --import='+pathToFileURL(shim).href};
+  const env={...process.env,PERFORMANCE_INSTALL_HOME:home,CODEX_HOME:path.join(home,'.codex'),CLAUDE_CONFIG_DIR:path.join(home,'.claude'),DISABLE_TELEMETRY:'1',DO_NOT_TRACK:'1',NODE_OPTIONS:(process.env.NODE_OPTIONS??'')+' --import='+pathToFileURL(shim).href};
   const result=await run(['add',source,'--yes',...(target==='auto'?[]:['--target',target])],env);
   fs.writeFileSync(path.join(output,target+'.log'),result.stdout+'\n'+result.stderr);
   assert.equal(result.code,0,`Installer ${target} failed; see private log.`);
@@ -30,13 +31,15 @@ try{
    const matches=[];
    const walk=(d,depth=0)=>{if(depth>6||!fs.existsSync(d))return;for(const entry of fs.readdirSync(d,{withFileTypes:true})){const full=path.join(d,entry.name);if(entry.isDirectory()){if(fs.existsSync(path.join(full,'skills'))&&fs.existsSync(path.join(full,host==='codex'?'.codex-plugin/plugin.json':'.claude-plugin/plugin.json')))matches.push(full);else walk(full,depth+1);}}};walk(cache);
    assert.ok(matches.length>0,`${host}: no actual installed copy in its cache`);
-   const installed=matches[0],names=fs.readdirSync(path.join(installed,'skills')).sort();assert.equal(names.length,9);
+   const installed=matches[0],names=fs.readdirSync(path.join(installed,'skills')).sort();assert.deepEqual(names,skills);
    const manifest=JSON.parse(fs.readFileSync(path.join(installed,host==='codex'?'.codex-plugin/plugin.json':'.claude-plugin/plugin.json')));
-   const expectedHook=`./hooks/${host==='codex'?'codex':'claude'}.json`;assert.equal(manifest.hooks,expectedHook);
+   const expectedHook=`./hooks/${host==='codex'?'codex':'claude'}.json`;assert.equal(manifest.hooks,expectedHook);assert.equal(manifest.version,meta.version);
    const config=JSON.parse(fs.readFileSync(path.join(installed,expectedHook)));assert.equal(Object.keys(config.hooks).length,3);
-   inventories[host]={skills:names,events:Object.keys(config.hooks),adapter:expectedHook};
+   const installedHash=treeHash(installed);
+   assert.equal(installedHash,treeHash(),'Installed tree mismatch for '+host);
+   inventories[host]={installedHash,version:manifest.version,skills:names,events:Object.keys(config.hooks),adapter:expectedHook};
   }
   results.push({target,exit:result.code,inventories});console.log('PASS isolated installer: '+target);
  }
- fs.writeFileSync(path.join(output,'results.json'),JSON.stringify({installer:'plugins@1.3.5',source:source.startsWith('LeonardSEO/')?source:'local checkout',node:process.version,method:'Node os.homedir shim for the Node installer, CLAUDE_CONFIG_DIR for child native Claude registration; actual HOME and CODEX_HOME untouched.',results},null,2)+'\n');
+ fs.writeFileSync(path.join(output,'results.json'),JSON.stringify({version:meta.version,pluginHash:treeHash(),installer:'plugins@1.3.5',source:source.startsWith('LeonardSEO/')?source:'local checkout',node:process.version,method:'Node os.homedir shim for the Node installer, CLAUDE_CONFIG_DIR for child native Claude registration; child CODEX_HOME isolated, actual user configuration untouched.',results},null,2)+'\n');
 }finally{fs.rmSync(root,{recursive:true,force:true});}

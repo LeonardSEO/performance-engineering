@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance Testing"
+  short_description: "Compare workloads and guard performance budgets"
+  default_prompt: "Use $performance-testing to pursue 100× speed, preserve correctness and prove the result or limits."

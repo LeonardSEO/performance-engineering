@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "performance-engineering",
-  "version": "0.2.1",
-  "description": "Nine focused skills and advisory hooks for evidence-led web, fullstack, React and React Native performance engineering.",
+  "version": "1.0.0",
+  "description": "Twelve focused skills and three advisory hooks for Codex and Claude Code. Target 100× speed on the actual task, preserve correctness and prove the result or limits with paired benchmarks.",
   "author": {
     "name": "Leonard van Hemert"
   },
@@ -14,7 +14,7 @@
       "interface": {
         "displayName": "Performance Engineering",
         "shortDescription": "Evidence-led performance",
-        "longDescription": "Nine focused skills and advisory hooks for evidence-led web, fullstack, React and React Native performance engineering.",
+        "longDescription": "Twelve focused skills and three advisory hooks for Codex and Claude Code. Target 100× speed on the actual task, preserve correctness and prove the result or limits with paired benchmarks.",
         "developerName": "Leonard van Hemert",
         "category": "Developer Tools",
         "logo": "./assets/logo.png",
@@ -24,7 +24,7 @@
         "privacyPolicyURL": "https://github.com/LeonardSEO/performance-engineering/blob/main/docs/hooks.md",
         "termsOfServiceURL": "https://github.com/LeonardSEO/performance-engineering/blob/main/LICENSE",
         "capabilities": [],
-        "defaultPrompt": "Diagnose the bottleneck, select relevant skills, preserve correctness, and compare equivalent measurements."
+        "defaultPrompt": "Pursue 100× faster, preserve correctness, and prove the gain or limits with reproducible measurements."
       },
       "hooks": "./hooks/codex.json",
       "review": {
@@ -32,7 +32,7 @@
         "commerce_description": "This plugin is completely free and does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Improved bilingual routing, loading/cache/scheduling/history recipes, executable labs and mutation recovery tests.",
+        "release_notes": "Twelve skills, bilingual symptom routing, quieter hooks, practical diagnostics and reproducible performance checks.",
         "countries": []
       }
     }

@@ -1,4 +1,4 @@
-export function page({variant='improved',scenario='loading',fail=false}){
+export function page({variant='improved',scenario='loading',fail=false,primaryFail=false}){
  const improved=variant==='improved';
  const image=improved?'<img id="hero" src="/generated/hero-800.webp" srcset="/generated/hero-800.webp 800w, /generated/hero-1600.webp 1600w" sizes="800px" width="2400" height="1350" fetchpriority="high" alt="Synthetic colored circles">':'<img id="hero" src="/generated/hero-original.png" alt="Synthetic colored circles">';
  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Performance lab</title>
@@ -14,8 +14,8 @@ export function page({variant='improved',scenario='loading',fail=false}){
  const read=async url=>{const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
  const showPrimary=data=>{document.querySelector('#primary').textContent=data.label;document.querySelector('#primary').setAttribute('aria-busy','false');stamp('primary');};
  const showOptional=data=>{document.querySelector('#optional').textContent=data.label;stamp('optional');};
- const primary=read('/api/primary'), optional=read('/api/optional'+(fail?'?fail=1':''));
- if(improved){primary.then(showPrimary).catch(()=>document.querySelector('#primary').textContent='Primary failed');optional.then(showOptional).catch(()=>{document.querySelector('#optional').textContent='Optional failed';stamp('optionalError')});}
+ const primary=read('/api/primary'+(${primaryFail}?'?fail=1':'')), optional=read('/api/optional'+(fail?'?fail=1':''));
+ if(improved){primary.then(showPrimary).catch(()=>{const target=document.querySelector('#primary');target.textContent='Primary failed';target.setAttribute('aria-busy','false');stamp('primaryError')});optional.then(showOptional).catch(()=>{document.querySelector('#optional').textContent='Optional failed';stamp('optionalError')});}
  else{Promise.all([primary,optional]).then(([a,b])=>{showPrimary(a);showOptional(b)}).catch(()=>document.querySelector('#status').textContent='Page failed');}
  const yieldMain=()=>globalThis.scheduler?.yield?globalThis.scheduler.yield():new Promise(r=>setTimeout(r,0));
  function job(){const end=performance.now()+1;while(performance.now()<end){}state.completedJobs++;}

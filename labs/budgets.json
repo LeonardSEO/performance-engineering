@@ -1,5 +1,23 @@
 {
- "loading":{"metric":"primaryMs","maximum":450},
- "assets":{"metric":"imageBytes","maximum":100000},
- "interaction":{"metric":"acknowledgmentProxyMs","maximum":100}
+  "loading": {
+    "metric": "primaryMs",
+    "maximum": 450,
+    "guards": [
+      { "metric": "pageReadyMs", "maximum": 1200 }
+    ]
+  },
+  "assets": {
+    "metric": "imageBytes",
+    "maximum": 100000
+  },
+  "interaction": {
+    "metric": "acknowledgmentProxyMs",
+    "maximum": 100,
+    "guards": [
+      {
+        "metric": "completionMs",
+        "maximum": 500
+      }
+    ]
+  }
 }

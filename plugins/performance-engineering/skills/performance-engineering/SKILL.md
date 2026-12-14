@@ -1,32 +1,35 @@
 ---
 name: performance-engineering
-description: "Diagnose or improve application performance using evidence, select the relevant data, backend, loading, asset, interaction, rendering, React, or React Native workflow, and verify comparable before/after results. Use for broad slowness, performance audits, budgets, or regressions; do not turn unrelated edits into audits."
+description: "Diagnose a slow or laggy app, long load time, Core Web Vitals, PageSpeed or Lighthouse regression, memory leak or unexplained stalls. Also for ‘de app is traag’, ‘de pagina laadt langzaam’ and ‘waar zit de vertraging?’. Route broad requests and verify the outcome."
 ---
 # Performance Engineering
 
-Improve the user journey that is actually slow. Begin with the symptom and the existing architecture, not a list of fashionable optimizations. Keep scope proportional: a local feedback change does not need a full audit.
+**Always pursue [100× faster](references/hundredfold.md) for the user's target operation.** Measure first. Test at least two different designs and implement the fastest correct one in scope. Use five or more matched pairs for a 100× claim. Preserve functionality, accuracy and reliability. Report the actual factor and rejected alternatives. If short, prove a bound or say 100× remains unproven. Reviews stay read-only.
 
-## Route the work
+Identify the user's delayed outcome and its owner. Start with one journey and its most likely one or two domains. For a known cause go straight to its owner. For an ambiguous complaint use the [diagnostic decision tree](references/diagnostic-decision-tree.md).
 
-| Evidence or symptom | Read next |
+## Choose evidence
+
+| Symptom or evidence | Read only what applies |
 |---|---|
-| Serial requests, stale results, cache misses | [Data performance](../data-performance/SKILL.md) |
-| Endpoint latency, queries, pools, server CPU | [Backend performance](../backend-performance/SKILL.md) |
-| Whole page blocked while a section loads | [Progressive page rendering](../progressive-page-rendering/SKILL.md) |
-| Late LCP, heavy images/fonts/bundles | [Asset performance](../asset-performance/SKILL.md) |
-| Input seems ignored, pending save, progress | [Doherty Threshold](../doherty-threshold/SKILL.md) |
-| Main-thread stalls, layout/paint, motion | [Rendering performance](../rendering-performance/SKILL.md) |
-| Confirmed React DOM / Next.js implementation | [React performance](../react-performance/SKILL.md) |
-| Confirmed React Native / Expo implementation | [React Native performance](../react-native-performance/SKILL.md) |
-
-Select the one or two domains most closely tied to the evidence, then expand only if diagnosis crosses a boundary. Inspect the affected workspace's installed versions. A TSX file alone does not establish which rendering platform is used.
+| Requests in series, redundant reads, stale results | [Data](../data-performance/SKILL.md) |
+| API tails, saturation, downstream waits, runtime CPU | [Backend](../backend-performance/SKILL.md) |
+| Query plan, joins, indexes, lock waits | [Database](../database-performance/SKILL.md) |
+| Growth over repeated navigation or requests | [Memory](../memory-performance/SKILL.md) |
+| Usable content blocked by a secondary section | [Progressive page rendering](../progressive-page-rendering/SKILL.md) |
+| Late LCP, fonts, images, JS transfer | [Assets](../asset-performance/SKILL.md) |
+| Action appears ignored, pending save or progress | [Doherty Threshold](../doherty-threshold/SKILL.md) |
+| Input delay, main thread, layout, paint or motion | [Rendering](../rendering-performance/SKILL.md) |
+| Confirmed React DOM / Next.js | [React](../react-performance/SKILL.md) |
+| Confirmed React Native / Expo | [React Native](../react-native-performance/SKILL.md) |
+| Repeatability, load test, budgets or regression gates | [Performance testing](../performance-testing/SKILL.md) |
 
 ## Working contract
 
-1. Establish the target journey, device/network or server load, relevant metric, and existing budget. For a runnable surface, follow [Measurement](references/measurement.md) before an optimization.
-2. Trace the dominant wait to requests, code, resources, or rendering. Separate measured causes from static hypotheses. Missing telemetry is unavailable, not a passing result.
-3. Make the smallest relevant change. Preserve authorization, tenant scope, validation, cache correctness, and recovery. Do not add a vendor, telemetry pipeline, dependency, or framework migration merely for this workflow.
-4. Repeat equivalent measurements and relevant correctness tests. Inspect variance. Remove speculative complexity that did not help; preserve independently justified correctness fixes while clearly distinguishing them from measured speed gains.
-5. Report conditions, baseline/result, evidence type, behavior checks, and limits. Keep field verification pending until enough post-release data exists. Recommend a proportional regression guard for the metric that justified the work.
+1. Confirm the affected workspace, runtime, versions, device or load, and existing budget. A TSX file alone is ambiguous. Follow [measurement](references/measurement.md) for a runnable optimization. For a web trace use the [tool recipes](references/web-evidence.md).
+2. Trace the critical wait. Rank observed impact, affected users, confidence and implementation cost. State which observation could disprove the leading hypothesis. When evidence ends, give a targeted next measurement. A review does not authorize edits.
+3. For an implementation change the smallest responsible layer. Preserve scope, authorization, validation, recovery and existing dependencies. Avoid unrelated tuning and new services.
+4. Repeat equivalent trials and correctness checks. Remove only your own unhelpful speculative complexity. Report independently justified correctness changes separately. Keep field confirmation pending until comparable post-release data exists.
+5. Use the [report template](references/report.md) for substantial work. Small fixes can fit in one sentence with the outcome, evidence and limit. Missing measurements stay unknown.
 
-When the page or profiler cannot run, provide prioritized hypotheses and exact verification steps. Do not claim measured improvements, universal budgets, an automatic Lighthouse pass, or superiority from source inspection alone.
+For an explicitly delegated read-only investigation, use the [investigator brief](references/investigator.md). No delegation is required for ordinary tasks.

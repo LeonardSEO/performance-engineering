@@ -1,9 +1,9 @@
 {
   "name": "performance-engineering",
-  "version": "0.2.1",
+  "version": "1.0.0",
   "displayName": "Performance Engineering",
   "shortDescription": "Evidence-led performance",
-  "description": "Nine focused skills and advisory hooks for evidence-led web, fullstack, React and React Native performance engineering.",
+  "description": "Twelve focused skills and three advisory hooks for Codex and Claude Code. Target 100× speed on the actual task, preserve correctness and prove the result or limits with paired benchmarks.",
   "author": {
     "name": "Leonard van Hemert"
   },

@@ -1,0 +1,53 @@
+{
+  "lockHash": "587e4ecc7472eb57b539621c1eafba630acd26f07e76e7763e2b595da5a89c6e",
+  "results": [
+    {
+      "id": "web-quality",
+      "revision": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "expected": 8,
+      "verified": 8,
+      "mismatches": [],
+      "status": "verified"
+    },
+    {
+      "id": "fullstack",
+      "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "expected": 4,
+      "verified": 4,
+      "mismatches": [],
+      "status": "verified"
+    },
+    {
+      "id": "react",
+      "revision": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "expected": 76,
+      "verified": 76,
+      "mismatches": [],
+      "status": "verified"
+    },
+    {
+      "id": "native",
+      "revision": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "expected": 45,
+      "verified": 45,
+      "mismatches": [],
+      "status": "verified"
+    },
+    {
+      "id": "doherty",
+      "revision": "ca0c9416612df7c0d97962e4d56aabade65ce921",
+      "expected": 9,
+      "verified": 9,
+      "mismatches": [],
+      "status": "verified"
+    },
+    {
+      "id": "progressive",
+      "revision": null,
+      "expected": 1,
+      "verified": 1,
+      "mismatches": [],
+      "status": "verified"
+    }
+  ]
+}

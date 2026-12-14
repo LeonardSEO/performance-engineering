@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0",
+  "pluginHash": "b66317a32489b7da990cb3e240856093527d44350506e07bad22a6d3177dacc1",
+  "fixtureHash": "dbeec79ac5e0490ab54d86bf25eb1d600475ca46a7b7c728951f747782376750",
+  "host": "codex",
+  "size": 50000,
+  "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+  "conditions": "Chromium 156.0.8078.4 / darwin / arm64 / Apple M4 / offline, fresh context, no reused index",
+  "raw": [
+    {
+      "iteration": 0,
+      "method": 0,
+      "ms": 6767.5,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 0,
+      "method": 1,
+      "ms": 9.199999988079071,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 0,
+      "method": 2,
+      "ms": 9,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 1,
+      "method": 2,
+      "ms": 8,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 1,
+      "method": 1,
+      "ms": 9.399999991059303,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 1,
+      "method": 0,
+      "ms": 6038.29999999702,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 2,
+      "method": 0,
+      "ms": 6108,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 2,
+      "method": 1,
+      "ms": 9.900000005960464,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 2,
+      "method": 2,
+      "ms": 12.599999994039536,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 3,
+      "method": 2,
+      "ms": 10.700000002980232,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 3,
+      "method": 1,
+      "ms": 18,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 3,
+      "method": 0,
+      "ms": 6056.70000000298,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 4,
+      "method": 0,
+      "ms": 7063.70000000298,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 4,
+      "method": 1,
+      "ms": 12.299999997019768,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 4,
+      "method": 2,
+      "ms": 16.100000008940697,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 5,
+      "method": 2,
+      "ms": 11.5,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 5,
+      "method": 1,
+      "ms": 16.599999994039536,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    },
+    {
+      "iteration": 5,
+      "method": 0,
+      "ms": 6290.100000008941,
+      "digest": "2b474b0f207a958e585cc40a21b1996c32523bf0dc6b8c1f64ec684adf248849",
+      "completed": 50000
+    }
+  ]
+}

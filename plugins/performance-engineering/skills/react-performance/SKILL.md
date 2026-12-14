@@ -1,8 +1,10 @@
 ---
 name: react-performance
-description: "Apply React DOM and Next.js-specific performance techniques after confirming installed versions and a measured render, hydration, server/client, bundle or data-loading bottleneck. Keep general data and loading rules in their owner skills; do not apply DOM APIs to React Native or add memoization everywhere."
+description: "Profile React DOM and Next.js re-renders, slow typing, context updates, hydration, Suspense and client waterfalls. Use for trage React-componenten, vaak opnieuw renderen and trage hydratie. Exclude React Native devices."
 ---
 # React Performance
+
+**Always pursue [100× faster](../performance-engineering/references/hundredfold.md) for the user's target operation.** Measure first. Test at least two different designs and implement the fastest correct one in scope. Use five or more matched pairs for a 100× claim. Preserve functionality, accuracy and reliability. Report the actual factor and rejected alternatives. If short, prove a bound or say 100× remains unproven. Reviews stay read-only.
 
 Read the affected workspace's package/config files before choosing APIs. Distinguish React DOM, Next.js App Router/Pages Router, and React Native. Check framework versions and compiler/caching configuration rather than assuming current documentation matches the project.
 
@@ -19,6 +21,8 @@ Read the affected workspace's package/config files before choosing APIs. Disting
 - Fix hydration causes instead of suppressing mismatches as a performance shortcut.
 
 Read [React and Next.js decisions](references/react-decisions.md) for cache, streaming and rendering changes. Use the existing framework and libraries; no blanket compiler enablement or dependency migrations.
+
+For an expensive commit, broad subscriptions or repeated effects read [Profiler diagnosis](references/profiler-diagnosis.md). For route waterfalls, serialized props, streaming or mismatches use [Next.js rendering](references/nextjs-rendering.md). Check the project's router, compiler and exact cache mode first.
 
 ## Verify
 
