@@ -31,8 +31,6 @@ jobs:
       - run: git diff --exit-code
       - run: npm run check
       - run: npm run eval:routing
-      - run: npm run eval:agents -- --delivery replay --dry-run
-      - run: npm run eval:implementations -- --delivery replay --dry-run
       - run: npm run build:release -- --submission --out validation/private/dist
       - run: npm run verify:release
       - uses: actions/upload-artifact@v4
@@ -59,6 +57,19 @@ jobs:
           node-version: '22'
       - run: npm install --prefix validation/private/host-clis --no-audit --no-fund @openai/codex@0.163.0 @anthropic-ai/claude-code@2.1.303
       - run: node scripts/smoke-host-loaders.mjs
+      # The replay preflight asks both installed CLIs for their versions.
+      - name: Expose pinned host commands
+        if: runner.os != 'Windows'
+        run: echo "$GITHUB_WORKSPACE/validation/private/host-clis/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Expose native Windows executables for shell-free invocation
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $modules = "validation/private/host-clis/node_modules"
+          (Resolve-Path "$modules/@openai/codex-win32-*/vendor/*/bin/codex.exe").Path | Split-Path -Parent >> $env:GITHUB_PATH
+          (Resolve-Path "$modules/@anthropic-ai/claude-code/bin/claude.exe").Path | Split-Path -Parent >> $env:GITHUB_PATH
+      - run: npm run eval:agents -- --delivery replay --dry-run
+      - run: npm run eval:implementations -- --delivery replay --dry-run
       - uses: actions/upload-artifact@v4
         with:
           name: native-loader-${{ matrix.os }}

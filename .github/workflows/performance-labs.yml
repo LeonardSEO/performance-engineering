@@ -7,7 +7,8 @@ permissions:
 
 jobs:
   browser-labs:
-    runs-on: ubuntu-latest
+    # The implementation scorer requires a working Chromium sandbox.
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,7 +18,7 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - run: npm run labs:assets
       - run: npm run labs:vendor
       - run: npm run bench:labs -- --assert-budgets --output validation/private/labs.json
